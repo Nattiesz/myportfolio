@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="760" fill="#f7f3ee"/><rect x="40" y="30" width="1120" height="700" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M41 68 H1159" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="49" r="6" fill="#d3c8bb"/>
+<circle cx="80" cy="49" r="6" fill="#d3c8bb"/>
+<circle cx="98" cy="49" r="6" fill="#d3c8bb"/>
+<rect x="420.0" y="40" width="360" height="18" rx="9" fill="#e6ded4"/>
+<text xml:space="preserve" x="70" y="106" font-size="18" fill="#6b4636" font-weight="700">moodrobe</text>
+<rect x="690" y="84" width="390" height="40" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="741" y="109" font-size="14" fill="#6b4636" text-anchor="middle">Wishlist</text>
+<text xml:space="preserve" x="836" y="109" font-size="14" fill="#6b4636" text-anchor="middle">Closet</text>
+<rect x="886" y="89" width="90" height="30" rx="15" fill="#8fd3b6"/>
+<text xml:space="preserve" x="931" y="109" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">Styling</text>
+<text xml:space="preserve" x="1026" y="109" font-size="14" fill="#6b4636" text-anchor="middle">Diary</text>
+<rect x="1094" y="84" width="40" height="40" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="1114" y="109" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">...</text>
+<text xml:space="preserve" x="80" y="168" font-size="18" fill="#6b4636" font-weight="700">Styling</text>
+<text xml:space="preserve" x="160" y="168" font-size="14" fill="#6b4636" font-style="italic">mix it, match it, wear it</text>
+<rect x="940" y="146" width="140" height="36" rx="18.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="1010.0" y="169.04" font-size="14" fill="#6b4636" text-anchor="middle">+ New look</text>
+<rect x="70" y="198" width="640" height="506" rx="24" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="86" y="214" width="608" height="300" rx="18" fill="#e6ded4"/>
+<text xml:space="preserve" x="390" y="244" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Christmas ootd</text>
+<text xml:space="preserve" x="390" y="264" font-size="13" fill="#6b4636" text-anchor="middle">24 Dec</text>
+<rect x="300" y="278" width="120" height="120" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="360" y="342" font-size="13" fill="#6b4636" text-anchor="middle">top</text>
+<rect x="310" y="406" width="100" height="96" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="360" y="458" font-size="13" fill="#6b4636" text-anchor="middle">skirt</text>
+<rect x="450" y="298" width="90" height="110" rx="14" fill="#ffffff" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<text xml:space="preserve" x="495" y="358" font-size="13" fill="#6b4636" text-anchor="middle">bag</text>
+<circle cx="540" cy="408" r="7" fill="#8fd3b6"/>
+<rect x="196" y="428" width="80" height="60" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="236" y="463" font-size="13" fill="#6b4636" text-anchor="middle">shoes</text>
+<circle cx="590" cy="268" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="590" y="273" font-size="14" fill="#6b4636" text-anchor="middle">★</text>
+<circle cx="560" cy="318" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="560" y="323" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="400" y="160" font-size="14" fill="#5ea8dc">1  selected piece: drag, resize, rotate, layer</text>
+<text xml:space="preserve" x="400" y="180" font-size="14" fill="#5ea8dc">2  Shuffle builds a look from your categories   3  tap an item to add it</text>
+<rect x="86" y="530" width="36" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="104.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">−</text>
+<rect x="130" y="530" width="36" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="148.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">+</text>
+<rect x="174" y="530" width="36" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="192.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">↺</text>
+<rect x="218" y="530" width="36" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="236.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">↻</text>
+<rect x="262" y="530" width="36" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="280.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">⇆</text>
+<rect x="306" y="530" width="64" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="338.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">Front</text>
+<rect x="378" y="530" width="64" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="410.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">Back</text>
+<rect x="450" y="530" width="64" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="482.0" y="549.68" font-size="13" fill="#6b4636" text-anchor="middle">Delete</text>
+<text xml:space="preserve" x="86" y="588" font-size="13" fill="#6b4636">Look name</text>
+<rect x="86" y="596" width="290" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="100" y="618" font-size="13" fill="#6b4636">Christmas ootd</text>
+<text xml:space="preserve" x="396" y="588" font-size="13" fill="#6b4636">Wear on</text>
+<rect x="396" y="596" width="298" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="410" y="618" font-size="13" fill="#6b4636">24 Dec 2026</text>
+<rect x="86" y="652" width="140" height="38" rx="19.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="156.0" y="676.04" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">Save look ✦</text>
+<rect x="236" y="652" width="110" height="38" rx="19.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="291.0" y="676.04" font-size="14" fill="#6b4636" text-anchor="middle">Shuffle</text>
+<rect x="356" y="652" width="100" height="38" rx="19.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="406.0" y="676.04" font-size="14" fill="#6b4636" text-anchor="middle">Share ✦</text>
+<text xml:space="preserve" x="694" y="676" font-size="13" fill="#6b4636" text-anchor="end">Clear</text>
+<circle cx="291" cy="646" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="291" y="651" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<rect x="730" y="198" width="400" height="506" rx="24" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="750" y="232" font-size="16" fill="#6b4636" font-weight="700" font-style="italic">from your closet</text>
+<rect x="946" y="218" width="16" height="16" rx="4" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="968" y="231" font-size="13" fill="#6b4636">include wishlist</text>
+<rect x="750" y="250" width="44.2" height="26" rx="13.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="772.1" y="267.5" font-size="13" fill="#6b4636" text-anchor="middle">All</text>
+<rect x="802.2" y="250" width="44.2" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="824.3000000000001" y="267.5" font-size="13" fill="#6b4636" text-anchor="middle">Top</text>
+<rect x="854.4000000000001" y="250" width="66.4" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="887.6000000000001" y="267.5" font-size="13" fill="#6b4636" text-anchor="middle">Bottom</text>
+<rect x="928.8000000000001" y="250" width="59.0" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="958.3000000000001" y="267.5" font-size="13" fill="#6b4636" text-anchor="middle">Shoes</text>
+<rect x="995.8000000000001" y="250" width="44.2" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="1017.9000000000001" y="267.5" font-size="13" fill="#6b4636" text-anchor="middle">Bag</text>
+<rect x="750" y="290" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="842" y="290" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="934" y="290" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="1026" y="290" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="750" y="382" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="842" y="382" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="934" y="382" width="82" height="82" rx="14" fill="#e6ded4"/>
+<rect x="1026" y="382" width="82" height="82" rx="14" fill="#e6ded4"/>
+<text xml:space="preserve" x="750" y="500" font-size="16" fill="#6b4636" font-weight="700" font-style="italic">stickers</text>
+<circle cx="774" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="834" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="894" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="954" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="1014" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="1074" cy="538" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="774" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="834" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="894" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="954" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="1014" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="1074" cy="594" r="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="750" y="658" width="170" height="34" rx="17.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="835.0" y="679.68" font-size="13" fill="#6b4636" text-anchor="middle">+ Text sticker</text>
+<circle cx="1100" cy="298" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="1100" y="303" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">3</text></svg>

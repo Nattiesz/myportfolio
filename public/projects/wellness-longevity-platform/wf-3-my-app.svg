@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Patient side (My) wireframes: home, exercise, vaccines" font-family="Quicksand, Mali, sans-serif">
+<title>Patient side (My) wireframes: home, exercise, vaccines</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbbfb2"/></marker></defs>
+<rect width="1200" height="760" fill="#f7f3ee"/>
+<text x="225" y="64" font-size="17" font-weight="700" text-anchor="middle" fill="#6b4636">My home</text>
+<rect x="75" y="80" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="185.0" y="92" width="80" height="8" rx="4" fill="#e6ded4"/>
+<text x="99" y="142" font-size="18" font-weight="700" text-anchor="start" fill="#6b4636">Hi, Somchai</text>
+<circle cx="339" cy="136" r="14" fill="#e6ded4"/>
+<circle cx="225" cy="230" r="54" fill="none" stroke="#e6ded4" stroke-width="14"/>
+<path d="M 225 176 A 54 54 0 1 1 173 245" fill="none" stroke="#8fd3b6" stroke-width="14" stroke-linecap="round"/>
+<text x="225" y="236" font-size="22" font-weight="700" text-anchor="middle" fill="#6b4636">72</text>
+<text x="225" y="310" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Wellness score  ▲ better</text>
+<text x="95" y="346" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Today</text>
+<rect x="91" y="358" width="268" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="103" y="367" width="16" height="16" rx="5" fill="#8fd3b6" stroke="#cbbfb2" stroke-width="2"/>
+<text x="129" y="380" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Walk 30 min</text>
+<rect x="91" y="400" width="268" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="103" y="409" width="16" height="16" rx="5" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="129" y="422" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Lunch: plan menu</text>
+<rect x="91" y="442" width="268" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="103" y="451" width="16" height="16" rx="5" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="129" y="464" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Check-in</text>
+<rect x="91" y="492" width="268" height="92" rx="16" fill="#f7f3ee" stroke="#cbbfb2" stroke-width="2"/>
+<text x="105" y="516" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Coach today</text>
+<rect x="105" y="530" width="230" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="105" y="545" width="190" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="105" y="560" width="150" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="91" y="596" width="268" height="50" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="115" cy="621" r="12" fill="#e6ded4"/>
+<text x="135" y="618" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Appointment</text>
+<text x="135" y="635" font-size="11.5" font-weight="500" text-anchor="start" fill="#6b4636">12 Dec · 09:30</text>
+<rect x="145" y="656" width="160" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="225" y="675.14" font-size="11.5" font-weight="600" text-anchor="middle" fill="#6b4636">My week summary</text>
+<circle cx="295" cy="184" r="11" fill="#5ea8dc"/>
+<text x="295" y="188.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="600" y="64" font-size="17" font-weight="700" text-anchor="middle" fill="#6b4636">My exercise</text>
+<rect x="450" y="80" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="560.0" y="92" width="80" height="8" rx="4" fill="#e6ded4"/>
+<text x="474" y="142" font-size="18" font-weight="700" text-anchor="start" fill="#6b4636">This week</text>
+<circle cx="714" cy="136" r="14" fill="#e6ded4"/>
+<circle cx="484" cy="184" r="15" fill="#e6ded4"/>
+<text x="484" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">M</text>
+<circle cx="523" cy="184" r="15" fill="#e6ded4"/>
+<text x="523" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">T</text>
+<circle cx="562" cy="184" r="15" fill="#8fd3b6"/>
+<text x="562" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">W</text>
+<circle cx="601" cy="184" r="15" fill="#e6ded4"/>
+<text x="601" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">T</text>
+<circle cx="640" cy="184" r="15" fill="#e6ded4"/>
+<text x="640" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">F</text>
+<circle cx="679" cy="184" r="15" fill="#e6ded4"/>
+<text x="679" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">S</text>
+<circle cx="718" cy="184" r="15" fill="#e6ded4"/>
+<text x="718" y="189" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">S</text>
+<rect x="466" y="220" width="268" height="84" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="478" y="232" width="60" height="60" rx="12" fill="#e6ded4"/>
+<text x="550" y="252" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Warm-up</text>
+<text x="550" y="270" font-size="11.5" font-weight="500" text-anchor="start" fill="#6b4636">5 min</text>
+<rect x="550" y="276" width="53.28" height="20.5" rx="10.25" fill="#8fd3b6"/>
+<text x="576.64" y="288" font-size="10.5" font-weight="600" text-anchor="middle" fill="#6b4636">Done ✓</text>
+<rect x="466" y="316" width="268" height="84" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="478" y="328" width="60" height="60" rx="12" fill="#e6ded4"/>
+<text x="550" y="348" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Main move A</text>
+<text x="550" y="366" font-size="11.5" font-weight="500" text-anchor="start" fill="#6b4636">Zone 2 · 30 min</text>
+<rect x="550" y="372" width="96" height="22" rx="11" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="598" y="386.78" font-size="10.5" font-weight="600" text-anchor="middle" fill="#6b4636">Log this move</text>
+<rect x="466" y="412" width="268" height="84" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="478" y="424" width="60" height="60" rx="12" fill="#e6ded4"/>
+<text x="550" y="444" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Main move B</text>
+<text x="550" y="462" font-size="11.5" font-weight="500" text-anchor="start" fill="#6b4636">Strength · 2 sets</text>
+<rect x="550" y="468" width="96" height="22" rx="11" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="598" y="482.78" font-size="10.5" font-weight="600" text-anchor="middle" fill="#6b4636">Log this move</text>
+<rect x="466" y="508" width="268" height="84" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="478" y="520" width="60" height="60" rx="12" fill="#e6ded4"/>
+<text x="550" y="540" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Cool-down</text>
+<text x="550" y="558" font-size="11.5" font-weight="500" text-anchor="start" fill="#6b4636">5 min</text>
+<rect x="550" y="564" width="96" height="22" rx="11" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="598" y="578.78" font-size="10.5" font-weight="600" text-anchor="middle" fill="#6b4636">Log this move</text>
+<rect x="480" y="620" width="240" height="44" rx="22" fill="#8fd3b6"/>
+<text x="600" y="647.04" font-size="14" font-weight="700" text-anchor="middle" fill="#6b4636">+ Log exercise</text>
+<circle cx="742" cy="230" r="11" fill="#5ea8dc"/>
+<text x="742" y="234.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="975" y="64" font-size="17" font-weight="700" text-anchor="middle" fill="#6b4636">My vaccines</text>
+<rect x="825" y="80" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="935.0" y="92" width="80" height="8" rx="4" fill="#e6ded4"/>
+<text x="849" y="142" font-size="18" font-weight="700" text-anchor="start" fill="#6b4636">My vaccines</text>
+<circle cx="1089" cy="136" r="14" fill="#e6ded4"/>
+<line x1="865" y1="176" x2="865" y2="530" stroke="#d3c8bb" stroke-width="3" stroke-dasharray="4 6"/>
+<circle cx="865" cy="204" r="10" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<rect x="887" y="180" width="222" height="54" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="901" y="204" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Hepatitis B</text>
+<rect x="901" y="214" width="80" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="1029" y="196" width="68" height="20" rx="10" fill="#e6ded4"/>
+<text x="1063" y="207.5" font-size="10" font-weight="600" text-anchor="middle" fill="#6b4636">Given ✔</text>
+<circle cx="865" cy="274" r="10" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<rect x="887" y="250" width="222" height="54" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="901" y="274" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Tetanus booster</text>
+<rect x="901" y="284" width="80" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="1029" y="266" width="68" height="20" rx="10" fill="#e6ded4"/>
+<text x="1063" y="277.5" font-size="10" font-weight="600" text-anchor="middle" fill="#6b4636">Given ✔</text>
+<circle cx="865" cy="344" r="10" fill="#8fd3b6" stroke="#ffffff" stroke-width="3"/>
+<rect x="887" y="320" width="222" height="54" rx="14" fill="#ffffff" stroke="#8fd3b6" stroke-width="3"/>
+<text x="901" y="344" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Influenza</text>
+<rect x="901" y="354" width="80" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="1029" y="336" width="68" height="20" rx="10" fill="#e6ded4"/>
+<text x="1063" y="347.5" font-size="10" font-weight="600" text-anchor="middle" fill="#6b4636">Due</text>
+<circle cx="865" cy="414" r="10" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<rect x="887" y="390" width="222" height="54" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="901" y="414" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Pneumococcal</text>
+<rect x="901" y="424" width="80" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="1029" y="406" width="68" height="20" rx="10" fill="#e6ded4"/>
+<text x="1063" y="417.5" font-size="10" font-weight="600" text-anchor="middle" fill="#6b4636">Booked</text>
+<circle cx="865" cy="484" r="10" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<rect x="887" y="460" width="222" height="54" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="901" y="484" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Shingles</text>
+<rect x="901" y="494" width="80" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="1029" y="476" width="68" height="20" rx="10" fill="#e6ded4"/>
+<text x="1063" y="487.5" font-size="10" font-weight="600" text-anchor="middle" fill="#6b4636">Not yet</text>
+<rect x="841" y="550" width="268" height="120" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="857" y="578" font-size="13" font-weight="700" text-anchor="start" fill="#6b4636">Side effects after a shot?</text>
+<rect x="857" y="592" width="200" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="857" y="614" width="236" height="36" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="975" y="636.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Report symptoms (AEFI)</text>
+<circle cx="1117" cy="328" r="11" fill="#5ea8dc"/>
+<text x="1117" y="332.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="72" cy="742" r="11" fill="#5ea8dc"/>
+<text x="72" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="89" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">The team’s plan, in plain words</text>
+<circle cx="452" cy="742" r="11" fill="#5ea8dc"/>
+<text x="452" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="469" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Warm-up → main moves → cool-down, log each</text>
+<circle cx="832" cy="742" r="11" fill="#5ea8dc"/>
+<text x="832" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="849" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Lifetime vaccine timeline + side-effect report</text>
+</svg>

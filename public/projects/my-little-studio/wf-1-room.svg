@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="760" fill="#f7f3ee"/><rect x="40" y="20" width="1120" height="690" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M41 58 H1159" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="39" r="6" fill="#d3c8bb"/>
+<circle cx="80" cy="39" r="6" fill="#d3c8bb"/>
+<circle cx="98" cy="39" r="6" fill="#d3c8bb"/>
+<rect x="420.0" y="30" width="360" height="18" rx="9" fill="#e6ded4"/>
+<rect x="41" y="59" width="1118" height="440.29999999999995" rx="0" fill="#ece5dc"/>
+<rect x="41" y="499.29999999999995" width="1118" height="188.7" rx="0" fill="#e6ded4"/>
+<rect x="130.44" y="134.48000000000002" width="245.96" height="213.86" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M253.42000000000002 134.48000000000002 V348.34000000000003 M130.44 241.41000000000003 H376.4" fill="none" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="443.48" y="169.64" font-size="18" fill="#6b4636" font-weight="700">Hi, welcome to my little studio</text>
+<rect x="443.48" y="185.64" width="220" height="9" rx="4.5" fill="#d3c8bb"/>
+<rect x="443.48" y="201.64" width="160" height="9" rx="4.5" fill="#d3c8bb"/>
+<ellipse cx="544.0999999999999" cy="618.8100000000001" rx="167.7" ry="31.45" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<ellipse cx="504.0999999999999" cy="612.8100000000001" rx="34" ry="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="474.0999999999999" cy="600.8100000000001" r="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="564.0999999999999" cy="616.8100000000001" r="4" fill="#d3c8bb"/>
+<circle cx="590.0999999999999" cy="624.8100000000001" r="4" fill="#d3c8bb"/>
+<circle cx="616.0999999999999" cy="616.8100000000001" r="4" fill="#d3c8bb"/>
+<circle cx="642.0999999999999" cy="624.8100000000001" r="4" fill="#d3c8bb"/>
+<text xml:space="preserve" x="504.0999999999999" y="672.26" font-size="13" fill="#6b4636" text-anchor="middle" font-style="italic">cat (pet me)</text>
+<rect x="443.48" y="448.98" width="447.2" height="25.16" rx="6" fill="#d9cbbb"/>
+<rect x="463.48" y="474.14000000000004" width="12" height="100.64" rx="4" fill="#d9cbbb"/>
+<rect x="858.6800000000001" y="474.14000000000004" width="12" height="100.64" rx="4" fill="#d9cbbb"/>
+<rect x="622.36" y="461.56" width="100.62" height="113.22" rx="18" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="898.68" y="165.64" width="157.29" height="371.69" rx="8" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M898.68 239.97799999999998 H1055.97" fill="none" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="908.68" y="209.97799999999998" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="930.68" y="209.97799999999998" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="952.68" y="209.97799999999998" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="974.68" y="209.97799999999998" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="996.68" y="209.97799999999998" width="14" height="28" rx="3" fill="#e6ded4"/>
+<path d="M898.68 314.316 H1055.97" fill="none" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="908.68" y="284.316" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="930.68" y="284.316" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="952.68" y="284.316" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="974.68" y="284.316" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="996.68" y="284.316" width="14" height="28" rx="3" fill="#e6ded4"/>
+<path d="M898.68 388.654 H1055.97" fill="none" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="908.68" y="358.654" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="930.68" y="358.654" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="952.68" y="358.654" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="974.68" y="358.654" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="996.68" y="358.654" width="14" height="28" rx="3" fill="#e6ded4"/>
+<path d="M898.68 462.99199999999996 H1055.97" fill="none" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="908.68" y="432.99199999999996" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="930.68" y="432.99199999999996" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="952.68" y="432.99199999999996" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="974.68" y="432.99199999999996" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="996.68" y="432.99199999999996" width="14" height="28" rx="3" fill="#e6ded4"/>
+<rect x="574.46" y="291.44" width="162.88" height="101.39479999999999" rx="8" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="592.46" y="313.44" width="80" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="592.46" y="329.44" width="120" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="592.46" y="345.44" width="60" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="649.9000000000001" y="392.8348" width="12" height="32.708" rx="3" fill="#cbbfb2"/>
+<rect x="477.43" y="399.79" width="83.03" height="49.480000000000004" rx="6" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="768.52" y="379.5" width="37.49" height="69.77" rx="8" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="118.49000000000001" y="441.24" width="146.88" height="186.44" rx="40" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M152.49 617.6800000000001 q10 -60 30 -70 q20 30 10 70" fill="#8fd3b6" opacity=".55"/>
+<rect x="760.52" y="163.64" width="109.39" height="105.22" rx="6" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="770.52" y="173.64" width="30" height="26" rx="3" fill="#ffffff"/>
+<rect x="808.52" y="179.64" width="34" height="34" rx="3" fill="#d3c8bb"/>
+<path d="M820.184 381.485 L862.5559999999999 381.485 L852.5559999999999 357.485 L828.184 357.485 Z" fill="#f2ece5" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="837.37" y="381.485" width="6" height="66.64" rx="3" fill="#cbbfb2"/>
+<rect x="822.37" y="444.125" width="36" height="8" rx="4" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="810.184" y="351.485" width="60.37200000000001" height="100.64" rx="12" fill="none" stroke="#5ea8dc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="890.68" y="159.64" width="173.29" height="383.69" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="566.46" y="285.44" width="178.88" height="163.54" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="589.7" y="251.44" width="132.39999999999998" height="26" rx="13" fill="#8fd3b6"/>
+<text xml:space="preserve" x="655.9000000000001" y="269.44" font-size="13" fill="#6b4636" text-anchor="middle" font-weight="700">Computer · Web</text>
+<rect x="471.43" y="379.79" width="95.03" height="75.48" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="756.52" y="373.5" width="61.49" height="81.77" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="102.49000000000001" y="411.24" width="178.88" height="226.44" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="756.52" y="159.64" width="117.39" height="113.22" rx="18" fill="none" stroke="#8fd3b6" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="60" y="72" width="230" height="38" rx="19.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="175.0" y="96.04" font-size="14" fill="#6b4636" text-anchor="middle">Name · UX/UI designer</text>
+<rect x="890" y="72" width="44" height="38" rx="19.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="912.0" y="96.76" font-size="16" fill="#6b4636" text-anchor="middle">☾</text>
+<rect x="942" y="72" width="60" height="38" rx="19.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="972.0" y="95.68" font-size="13" fill="#6b4636" text-anchor="middle">TH</text>
+<rect x="1010" y="72" width="130" height="38" rx="19.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="1075.0" y="96.04" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">✨ Explore</text>
+<circle cx="1124" cy="128" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="1124" y="133" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<circle cx="576.4599999999999" cy="299.44" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="576.4599999999999" y="304.44" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="796.184" cy="361.485" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="796.184" y="366.485" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<circle cx="448.0999999999999" cy="584.8100000000001" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="448.0999999999999" y="589.8100000000001" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text xml:space="preserve" x="60" y="738" font-size="14" fill="#5ea8dc">1  every object is a real button, labelled on hover    2  lamp switch    3  the cat walks to bed at night    4  Explore lists every spot</text></svg>

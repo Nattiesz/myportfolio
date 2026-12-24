@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Personalized Care worklist wireframe" font-family="Quicksand, Mali, sans-serif">
+<title>Personalized Care worklist wireframe</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbbfb2"/></marker></defs>
+<rect width="1200" height="760" fill="#f7f3ee"/>
+<rect x="40" y="30" width="1120" height="680" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<line x1="40" y1="70" x2="1160" y2="70" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="80" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="98" cy="50" r="6" fill="#e6ded4"/>
+<rect x="130" y="41" width="420" height="18" rx="9" fill="#f1ebe3"/>
+<text x="144" y="56" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Personalized Care · Worklist</text>
+<rect x="56" y="86" width="180" height="610" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="72" y="102" width="34" height="34" rx="10" fill="#e6ded4"/>
+<text x="116" y="125" font-size="15" font-weight="700" text-anchor="start" fill="#6b4636">PC</text>
+<circle cx="86" cy="171" r="8" fill="#d3c8bb"/>
+<text x="104" y="176" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Customers</text>
+<rect x="66" y="194" width="160" height="34" rx="12" fill="#8fd3b6"/>
+<circle cx="86" cy="211" r="8" fill="#ffffff"/>
+<text x="104" y="216" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Worklist</text>
+<circle cx="86" cy="251" r="8" fill="#d3c8bb"/>
+<text x="104" y="256" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Dashboard</text>
+<circle cx="86" cy="291" r="8" fill="#d3c8bb"/>
+<text x="104" y="296" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Settings</text>
+<text x="252" y="114" font-size="22" font-weight="700" text-anchor="start" fill="#6b4636">Worklist</text>
+<text x="252" y="136" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Who do I need to care for today?</text>
+<rect x="852" y="96" width="76" height="34" rx="17" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="890" y="117.68" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">Guide</text>
+<rect x="938" y="96" width="86" height="34" rx="17" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="981" y="117.68" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">Reports</text>
+<rect x="1034" y="96" width="110" height="34" rx="17" fill="#8fd3b6"/>
+<text x="1089" y="117.68" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">Record care</text>
+<rect x="252" y="152" width="892" height="40" rx="14" fill="#f1ebe3"/>
+<circle cx="274" cy="172" r="10" fill="#d3c8bb"/>
+<text x="294" y="177" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">3 customers have no primary caretaker yet</text>
+<text x="1132" y="177" font-size="13" font-weight="600" text-anchor="end" fill="#6b4636">Show them  &gt;</text>
+<rect x="252" y="206" width="94" height="32" rx="16" fill="#8fd3b6"/>
+<text x="299" y="227" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">All · 12</text>
+<rect x="356" y="206" width="102" height="32" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="407" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">To do · 5</text>
+<rect x="468" y="206" width="142" height="32" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="539" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">Hospital appts</text>
+<rect x="620" y="206" width="118" height="32" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="679" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">Visits (VN)</text>
+<rect x="748" y="206" width="102" height="32" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="799" y="227" font-size="13" font-weight="600" text-anchor="middle" fill="#6b4636">Handovers</text>
+<rect x="252" y="252" width="892" height="92" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="266" y="264" width="270" height="34" rx="12" fill="#f1ebe3"/>
+<text x="282" y="286" font-size="12.5" font-weight="500" text-anchor="start" fill="#6b4636">Search name / HN / phone</text>
+<rect x="550" y="264" width="156" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="564" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Caretaker: me</text>
+<rect x="718" y="264" width="156" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="732" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Date: ±1 day</text>
+<rect x="886" y="264" width="156" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="900" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Program: all</text>
+<rect x="1058" y="264" width="74" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="1095" y="285.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">More</text>
+<text x="266" y="328" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Active:</text>
+<rect x="318" y="314" width="116.56" height="21" rx="10.5" fill="#e6ded4"/>
+<text x="376.28" y="326.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Caretaker: me  ×</text>
+<rect x="448" y="314" width="147.36" height="21" rx="10.5" fill="#e6ded4"/>
+<text x="521.68" y="326.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Include unassigned  ×</text>
+<rect x="252" y="358" width="892" height="340" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="254" y="360" width="888" height="36" rx="14" fill="#f7f3ee"/>
+<text x="266" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Customer</text>
+<text x="462" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Type</text>
+<text x="612" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Due</text>
+<text x="692" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Caretaker</text>
+<text x="832" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Status</text>
+<text x="952" y="383" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Actions</text>
+<text x="266" y="418" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Somchai K.</text>
+<rect x="266" y="426" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="422" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Follow-up call</text>
+<text x="612" y="422" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">08:30</text>
+<text x="692" y="422" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Malee S.</text>
+<circle cx="838" cy="418" r="5" fill="#d3c8bb"/>
+<text x="850" y="422" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Overdue</text>
+<rect x="952" y="405" width="112" height="28" rx="14" fill="#8fd3b6"/>
+<text x="1008" y="423.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Record result</text>
+<text x="1078" y="423" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<line x1="264" y1="446" x2="1132" y2="446" stroke="#efe8df" stroke-width="1.5"/>
+<text x="266" y="466" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Napa T.</text>
+<rect x="266" y="474" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="470" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Handover</text>
+<text x="612" y="470" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">10:30</text>
+<text x="692" y="470" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Anan P.</text>
+<circle cx="838" cy="466" r="5" fill="#d3c8bb"/>
+<text x="850" y="470" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Waiting</text>
+<rect x="952" y="453" width="112" height="28" rx="14" fill="#e6ded4"/>
+<text x="1008" y="471.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Open file</text>
+<text x="1078" y="471" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<line x1="264" y1="494" x2="1132" y2="494" stroke="#efe8df" stroke-width="1.5"/>
+<text x="266" y="514" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Preecha W.</text>
+<rect x="266" y="522" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="518" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Hospital appt</text>
+<text x="612" y="518" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">11:00</text>
+<text x="692" y="518" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Malee S.</text>
+<circle cx="838" cy="514" r="5" fill="#d3c8bb"/>
+<text x="850" y="518" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Booked</text>
+<rect x="952" y="501" width="112" height="28" rx="14" fill="#8fd3b6"/>
+<text x="1008" y="519.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Open file</text>
+<text x="1078" y="519" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<line x1="264" y1="542" x2="1132" y2="542" stroke="#efe8df" stroke-width="1.5"/>
+<text x="266" y="562" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Suda R.</text>
+<rect x="266" y="570" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="566" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Visit (VN)</text>
+<text x="612" y="566" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">13:15</text>
+<text x="692" y="566" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">(Primary) Anan P.</text>
+<circle cx="838" cy="562" r="5" fill="#d3c8bb"/>
+<text x="850" y="566" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Not yet</text>
+<rect x="952" y="549" width="112" height="28" rx="14" fill="#e6ded4"/>
+<text x="1008" y="567.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Record care</text>
+<text x="1078" y="567" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<line x1="264" y1="590" x2="1132" y2="590" stroke="#efe8df" stroke-width="1.5"/>
+<text x="266" y="610" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Wichai L.</text>
+<rect x="266" y="618" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="614" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Follow-up call</text>
+<text x="612" y="614" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">15:00</text>
+<text x="692" y="614" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Unassigned</text>
+<circle cx="838" cy="610" r="5" fill="#d3c8bb"/>
+<text x="850" y="614" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Waiting</text>
+<rect x="952" y="597" width="112" height="28" rx="14" fill="#8fd3b6"/>
+<text x="1008" y="615.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Take it</text>
+<text x="1078" y="615" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<line x1="264" y1="638" x2="1132" y2="638" stroke="#efe8df" stroke-width="1.5"/>
+<text x="266" y="658" font-size="13.5" font-weight="700" text-anchor="start" fill="#6b4636">Ratana B.</text>
+<rect x="266" y="666" width="90" height="6" rx="3" fill="#d3c8bb"/>
+<text x="462" y="662" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Handover</text>
+<text x="612" y="662" font-size="13" font-weight="600" text-anchor="start" fill="#6b4636">No date</text>
+<text x="692" y="662" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Malee S.</text>
+<circle cx="838" cy="658" r="5" fill="#8fd3b6"/>
+<text x="850" y="662" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Done</text>
+<rect x="952" y="645" width="112" height="28" rx="14" fill="#e6ded4"/>
+<text x="1008" y="663.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">View result</text>
+<text x="1078" y="663" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">More</text>
+<circle cx="1152" cy="172" r="11" fill="#5ea8dc"/>
+<text x="1152" y="176.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="1152" cy="280" r="11" fill="#5ea8dc"/>
+<text x="1152" y="284.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="1152" cy="420" r="11" fill="#5ea8dc"/>
+<text x="1152" y="424.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="52" cy="742" r="11" fill="#5ea8dc"/>
+<text x="52" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="69" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Added after UAT 1: unassigned people were invisible</text>
+<circle cx="432" cy="742" r="11" fill="#5ea8dc"/>
+<text x="432" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="449" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Same filter bar on every list</text>
+<circle cx="812" cy="742" r="11" fill="#5ea8dc"/>
+<text x="812" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="829" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">One labelled main button per row</text>
+</svg>

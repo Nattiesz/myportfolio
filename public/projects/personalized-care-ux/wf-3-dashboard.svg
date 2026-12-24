@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Personalized Care dashboard wireframe with shared filters and Excel buttons" font-family="Quicksand, Mali, sans-serif">
+<title>Personalized Care dashboard wireframe with shared filters and Excel buttons</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbbfb2"/></marker></defs>
+<rect width="1200" height="760" fill="#f7f3ee"/>
+<rect x="40" y="30" width="1120" height="680" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<line x1="40" y1="70" x2="1160" y2="70" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="80" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="98" cy="50" r="6" fill="#e6ded4"/>
+<rect x="130" y="41" width="420" height="18" rx="9" fill="#f1ebe3"/>
+<text x="144" y="56" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Personalized Care · Dashboard</text>
+<rect x="56" y="86" width="180" height="610" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="72" y="102" width="34" height="34" rx="10" fill="#e6ded4"/>
+<text x="116" y="125" font-size="15" font-weight="700" text-anchor="start" fill="#6b4636">PC</text>
+<circle cx="86" cy="171" r="8" fill="#d3c8bb"/>
+<text x="104" y="176" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Customers</text>
+<circle cx="86" cy="211" r="8" fill="#d3c8bb"/>
+<text x="104" y="216" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Worklist</text>
+<rect x="66" y="234" width="160" height="34" rx="12" fill="#8fd3b6"/>
+<circle cx="86" cy="251" r="8" fill="#ffffff"/>
+<text x="104" y="256" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Dashboard</text>
+<circle cx="86" cy="291" r="8" fill="#d3c8bb"/>
+<text x="104" y="296" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Settings</text>
+<text x="252" y="114" font-size="22" font-weight="700" text-anchor="start" fill="#6b4636">Dashboard</text>
+<text x="252" y="136" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">Daily check for the team lead — every chart can export its rows</text>
+<rect x="1034" y="96" width="110" height="34" rx="17" fill="#8fd3b6"/>
+<text x="1089" y="117.68" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">Reports (3)</text>
+<rect x="252" y="152" width="892" height="50" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="264" y="160" width="140" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="278" y="182" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">1–30 Nov</text>
+<rect x="414" y="160" width="140" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="428" y="182" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Branch: all</text>
+<rect x="564" y="160" width="140" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="578" y="182" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Caretaker: all</text>
+<rect x="714" y="160" width="140" height="34" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="728" y="182" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Program: all</text>
+<rect x="880" y="167" width="40" height="20" rx="10" fill="#8fd3b6" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="909" cy="177" r="7" fill="#ffffff"/>
+<text x="928" y="182" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Include non-PC handovers</text>
+<rect x="252" y="214" width="892" height="36" rx="12" fill="#f1ebe3"/>
+<text x="268" y="237" font-size="12.5" font-weight="700" text-anchor="start" fill="#6b4636">Birthdays</text>
+<rect x="348" y="223" width="140" height="21" rx="10.5" fill="#ffffff"/>
+<text x="418" y="235.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Napa T. · today</text>
+<rect x="498" y="223" width="140" height="21" rx="10.5" fill="#ffffff"/>
+<text x="568" y="235.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Suda R. · in 2 days</text>
+<rect x="648" y="223" width="140" height="21" rx="10.5" fill="#ffffff"/>
+<text x="718" y="235.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Anan P. · in 5 days</text>
+<rect x="252" y="262" width="208" height="86" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="268" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Customers in care</text>
+<rect x="268" y="300" width="70" height="18" rx="9" fill="#d3c8bb"/>
+<text x="268" y="336" font-size="11" font-weight="500" text-anchor="start" fill="#6b4636">vs previous period</text>
+<rect x="480" y="262" width="208" height="86" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="496" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Visit days</text>
+<rect x="496" y="300" width="70" height="18" rx="9" fill="#d3c8bb"/>
+<text x="496" y="336" font-size="11" font-weight="500" text-anchor="start" fill="#6b4636">vs previous period</text>
+<rect x="708" y="262" width="208" height="86" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="724" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Cared for</text>
+<rect x="724" y="300" width="70" height="18" rx="9" fill="#d3c8bb"/>
+<text x="724" y="336" font-size="11" font-weight="500" text-anchor="start" fill="#6b4636">vs previous period</text>
+<rect x="936" y="262" width="208" height="86" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="952" y="286" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Handovers</text>
+<rect x="952" y="300" width="70" height="18" rx="9" fill="#d3c8bb"/>
+<text x="952" y="336" font-size="11" font-weight="500" text-anchor="start" fill="#6b4636">vs previous period</text>
+<rect x="252" y="362" width="520" height="170" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="268" y="390" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Did we care for everyone? (daily)</text>
+<rect x="694" y="374" width="64" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="726" y="391.32" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Excel</text>
+<rect x="276.0" y="480" width="25.714285714285715" height="30" rx="4" fill="#8fd3b6"/>
+<rect x="309.7142857142857" y="443" width="25.714285714285715" height="67" rx="4" fill="#e6ded4"/>
+<rect x="343.42857142857144" y="476" width="25.714285714285715" height="34" rx="4" fill="#e6ded4"/>
+<rect x="377.1428571428571" y="439" width="25.714285714285715" height="71" rx="4" fill="#8fd3b6"/>
+<rect x="410.8571428571429" y="472" width="25.714285714285715" height="38" rx="4" fill="#e6ded4"/>
+<rect x="444.57142857142856" y="435" width="25.714285714285715" height="75" rx="4" fill="#e6ded4"/>
+<rect x="478.2857142857143" y="468" width="25.714285714285715" height="42" rx="4" fill="#8fd3b6"/>
+<rect x="512.0" y="431" width="25.714285714285715" height="79" rx="4" fill="#e6ded4"/>
+<rect x="545.7142857142858" y="464" width="25.714285714285715" height="46" rx="4" fill="#e6ded4"/>
+<rect x="579.4285714285714" y="427" width="25.714285714285715" height="83" rx="4" fill="#8fd3b6"/>
+<rect x="613.1428571428571" y="460" width="25.714285714285715" height="50" rx="4" fill="#e6ded4"/>
+<rect x="646.8571428571429" y="423" width="25.714285714285715" height="87" rx="4" fill="#e6ded4"/>
+<rect x="680.5714285714286" y="456" width="25.714285714285715" height="54" rx="4" fill="#8fd3b6"/>
+<rect x="714.2857142857142" y="419" width="25.714285714285715" height="91" rx="4" fill="#e6ded4"/>
+<rect x="792" y="362" width="352" height="170" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="808" y="390" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Handovers: from whom, done?</text>
+<rect x="1066" y="374" width="64" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="1098" y="391.32" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Excel</text>
+<rect x="808" y="410" width="90" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="912" y="408" width="60" height="12" rx="6" fill="#8fd3b6"/>
+<rect x="808" y="438" width="90" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="912" y="436" width="101" height="12" rx="6" fill="#e6ded4"/>
+<rect x="808" y="466" width="90" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="912" y="464" width="142" height="12" rx="6" fill="#e6ded4"/>
+<rect x="808" y="494" width="90" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="912" y="492" width="183" height="12" rx="6" fill="#e6ded4"/>
+<rect x="252" y="546" width="892" height="152" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="268" y="574" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Caretakers — customers, visits, cared for</text>
+<rect x="1066" y="558" width="64" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="1098" y="575.32" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Excel</text>
+<rect x="264" y="586" width="868" height="28" rx="8" fill="#f7f3ee"/>
+<text x="272" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Caretaker</text>
+<text x="512" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Primary</text>
+<text x="632" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Backup</text>
+<text x="752" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Visit days</text>
+<text x="892" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Cared for</text>
+<text x="1032" y="605" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">%</text>
+<text x="272" y="634" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Malee S.</text>
+<rect x="512" y="625" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="632" y="625" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="752" y="625" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="892" y="625" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="1032" y="625" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<text x="272" y="662" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Anan P.</text>
+<rect x="512" y="653" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="632" y="653" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="752" y="653" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="892" y="653" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<rect x="1032" y="653" width="40" height="8" rx="4" fill="#d3c8bb"/>
+<circle cx="1152" cy="176" r="11" fill="#5ea8dc"/>
+<text x="1152" y="180.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="764" cy="376" r="11" fill="#5ea8dc"/>
+<text x="764" y="380.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="1152" cy="130" r="11" fill="#5ea8dc"/>
+<text x="1152" y="134.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="52" cy="742" r="11" fill="#5ea8dc"/>
+<text x="52" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="69" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">One filter bar for every chart and file</text>
+<circle cx="432" cy="742" r="11" fill="#5ea8dc"/>
+<text x="432" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="449" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Each chart exports the same rows it shows</text>
+<circle cx="812" cy="742" r="11" fill="#5ea8dc"/>
+<text x="812" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="829" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">8 old reports on 4 pages → 3 reports here</text>
+</svg>

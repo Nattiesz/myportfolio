@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="420" fill="#f7f3ee"/><text xml:space="preserve" x="600" y="40" font-size="18" fill="#6b4636" text-anchor="middle" font-weight="700">How staff use the fitness room counter</text>
+<rect x="45.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#8fd3b6" stroke-width="2"/>
+<circle cx="71.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="71.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="93.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Set up the camera</text>
+<text xml:space="preserve" x="63.0" y="130" font-size="14" fill="#6b4636">draw tracking, door and</text>
+<text xml:space="preserve" x="63.0" y="148" font-size="14" fill="#6b4636">mirror zones; set the rules</text>
+<rect x="335.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="361.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="361.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">2</text>
+<text xml:space="preserve" x="383.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Let it count</text>
+<text xml:space="preserve" x="353.0" y="130" font-size="14" fill="#6b4636">entries at the door, people</text>
+<text xml:space="preserve" x="353.0" y="148" font-size="14" fill="#6b4636">in the room every 2 s</text>
+<rect x="625.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="651.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="651.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">3</text>
+<text xml:space="preserve" x="673.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Hourly slots fill in</text>
+<text xml:space="preserve" x="643.0" y="130" font-size="14" fill="#6b4636">peak in room, walk-ins and</text>
+<text xml:space="preserve" x="643.0" y="148" font-size="14" fill="#6b4636">photos per hour</text>
+<rect x="915.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="941.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="941.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">4</text>
+<text xml:space="preserve" x="963.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Key in bookings</text>
+<text xml:space="preserve" x="933.0" y="130" font-size="14" fill="#6b4636">booked / paid number for</text>
+<text xml:space="preserve" x="933.0" y="148" font-size="14" fill="#6b4636">each slot</text>
+<rect x="915.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="941.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="941.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">5</text>
+<text xml:space="preserve" x="963.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Read the status</text>
+<text xml:space="preserve" x="933.0" y="305" font-size="14" fill="#6b4636">normal, over booking or over</text>
+<text xml:space="preserve" x="933.0" y="323" font-size="14" fill="#6b4636">limit</text>
+<rect x="625.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="651.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="651.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">6</text>
+<text xml:space="preserve" x="673.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Check the evidence</text>
+<text xml:space="preserve" x="643.0" y="305" font-size="14" fill="#6b4636">photos saved when the room</text>
+<text xml:space="preserve" x="643.0" y="323" font-size="14" fill="#6b4636">hit the threshold</text>
+<rect x="335.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="361.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="361.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">7</text>
+<text xml:space="preserve" x="383.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Add a note</text>
+<text xml:space="preserve" x="353.0" y="305" font-size="14" fill="#6b4636">explain the slot for whoever</text>
+<text xml:space="preserve" x="353.0" y="323" font-size="14" fill="#6b4636">reviews it</text>
+<line x1="289.0" y1="120.0" x2="329.0" y2="120.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="579.0" y1="120.0" x2="619.0" y2="120.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="869.0" y1="120.0" x2="909.0" y2="120.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="1035.0" y1="174" x2="1035.0" y2="239" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="911.0" y1="295.0" x2="871.0" y2="295.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="621.0" y1="295.0" x2="581.0" y2="295.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/></svg>

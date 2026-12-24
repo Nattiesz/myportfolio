@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Quicksand, 'Mali', system-ui, sans-serif">
+<rect width="1200" height="600" rx="28" fill="#FFFBF5"/>
+<text x="60" y="52" font-size="26" font-weight="700" fill="#3f2a22">Validation mAP50 per epoch</text>
+<text x="60" y="78" font-size="15" fill="#8a6f63">same 127-frame validation set for every round · RT-DETR-x fine-tuned from COCO weights</text>
+<line x1="110" x2="950" y1="500.0" y2="500.0" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="505.0" font-size="14" text-anchor="end" fill="#a08b80">0.82</text>
+<line x1="110" x2="950" y1="427.3" y2="427.3" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="432.3" font-size="14" text-anchor="end" fill="#a08b80">0.84</text>
+<line x1="110" x2="950" y1="354.5" y2="354.5" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="359.5" font-size="14" text-anchor="end" fill="#a08b80">0.86</text>
+<line x1="110" x2="950" y1="281.8" y2="281.8" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="286.8" font-size="14" text-anchor="end" fill="#a08b80">0.88</text>
+<line x1="110" x2="950" y1="209.1" y2="209.1" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="214.1" font-size="14" text-anchor="end" fill="#a08b80">0.90</text>
+<line x1="110" x2="950" y1="136.4" y2="136.4" stroke="#eadfd6" stroke-width="1.2"/>
+<text x="96" y="141.4" font-size="14" text-anchor="end" fill="#a08b80">0.92</text>
+<text x="110.0" y="528" font-size="14" text-anchor="middle" fill="#a08b80">1</text>
+<text x="350.0" y="528" font-size="14" text-anchor="middle" fill="#a08b80">5</text>
+<text x="650.0" y="528" font-size="14" text-anchor="middle" fill="#a08b80">10</text>
+<text x="950.0" y="528" font-size="14" text-anchor="middle" fill="#a08b80">15</text>
+<text x="530.0" y="556" font-size="15" text-anchor="middle" fill="#8a6f63">epoch</text>
+<line x1="110" x2="950" y1="430.9" y2="430.9" stroke="#9b8579" stroke-width="2" stroke-dasharray="3 6"/>
+<text x="944" y="422.9" font-size="14" text-anchor="end" fill="#7a645a">original COCO model 0.839</text>
+<polyline points="110.0,456.4 170.0,369.1 230.0,332.7 290.0,310.9 350.0,310.9 410.0,307.3 470.0,318.2 530.0,310.9 590.0,289.1 650.0,285.5 710.0,296.4 770.0,281.8 830.0,296.4 890.0,281.8 950.0,303.6" fill="none" stroke="#9ED9C1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950.0" cy="303.6" r="5" fill="#9ED9C1"/>
+<polyline points="110.0,376.4 170.0,292.7 230.0,292.7 290.0,234.5 350.0,212.7 410.0,205.5 470.0,220.0 530.0,230.9 590.0,223.6 650.0,216.4 710.0,187.3 770.0,187.3 830.0,169.1 890.0,172.7 950.0,205.5" fill="none" stroke="#8FC3EB" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950.0" cy="205.5" r="5" fill="#8FC3EB"/>
+<polyline points="110.0,343.6 170.0,256.4 230.0,260.0 290.0,209.1 350.0,190.9 410.0,172.7 470.0,169.1 530.0,154.5 590.0,150.9 650.0,143.6 710.0,140.0 770.0,147.3 830.0,154.5 890.0,147.3 950.0,140.0" fill="none" stroke="#2F9E7A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950.0" cy="140.0" r="5" fill="#2F9E7A"/>
+<polyline points="110.0,281.8 170.0,267.3 230.0,260.0 290.0,227.3 350.0,165.5 410.0,176.4 470.0,176.4 530.0,209.1 590.0,187.3 650.0,176.4 710.0,165.5 770.0,169.1 830.0,172.7 890.0,172.7 950.0,161.8" fill="none" stroke="#E9A2C0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950.0" cy="161.8" r="5" fill="#E9A2C0"/>
+<polyline points="110.0,340.0 170.0,223.6 230.0,201.8 290.0,176.4 350.0,161.8 410.0,150.9 470.0,147.3 530.0,143.6" fill="none" stroke="#E8B04B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="530.0" cy="143.6" r="5" fill="#E8B04B"/>
+<line x1="980" x2="1012" y1="110" y2="110" stroke="#9ED9C1" stroke-width="4" stroke-linecap="round"/>
+<text x="1022" y="115" font-size="16" font-weight="700" fill="#3f2a22">Round 2</text>
+<text x="1022" y="135" font-size="13" fill="#8a6f63">best: 0.880</text>
+<line x1="980" x2="1012" y1="172" y2="172" stroke="#8FC3EB" stroke-width="4" stroke-linecap="round"/>
+<text x="1022" y="177" font-size="16" font-weight="700" fill="#3f2a22">Round 3</text>
+<text x="1022" y="197" font-size="13" fill="#8a6f63">best: 0.911</text>
+<line x1="980" x2="1012" y1="234" y2="234" stroke="#2F9E7A" stroke-width="4" stroke-linecap="round"/>
+<text x="1022" y="239" font-size="16" font-weight="700" fill="#3f2a22">Round 4</text>
+<text x="1022" y="259" font-size="13" fill="#8a6f63">best: 0.919</text>
+<line x1="980" x2="1012" y1="296" y2="296" stroke="#E9A2C0" stroke-width="4" stroke-linecap="round"/>
+<text x="1022" y="301" font-size="16" font-weight="700" fill="#3f2a22">Round 5</text>
+<text x="1022" y="321" font-size="13" fill="#8a6f63">best: 0.913</text>
+<line x1="980" x2="1012" y1="358" y2="358" stroke="#E8B04B" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="1022" y="363" font-size="16" font-weight="700" fill="#3f2a22">Round 6</text>
+<text x="1022" y="383" font-size="13" fill="#8a6f63">training now · 8/15</text>
+<text x="980" y="426" font-size="13" fill="#b0675e">Round 1 failed: 0.05–0.18,</text>
+<text x="980" y="444" font-size="13" fill="#b0675e">far below this chart</text>
+</svg>

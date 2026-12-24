@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="760" fill="#f7f3ee"/><rect x="40" y="16" width="1120" height="704" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<path d="M41 54 H1159" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="35" r="6" fill="#d3c8bb"/>
+<circle cx="80" cy="35" r="6" fill="#d3c8bb"/>
+<circle cx="98" cy="35" r="6" fill="#d3c8bb"/>
+<rect x="420.0" y="26" width="360" height="18" rx="9" fill="#e6ded4"/>
+<rect x="41" y="55" width="200" height="662" rx="0" fill="#f2ece5"/>
+<text xml:space="preserve" x="64" y="88" font-size="14" fill="#6b4636" font-weight="700">Hospital portal</text>
+<rect x="64" y="116" width="120" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="64" y="146" width="120" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="64" y="176" width="150" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="64" y="206" width="120" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="64" y="236" width="120" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="64" y="266" width="120" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="56" y="170" width="172" height="30" rx="10" fill="#8fd3b6" opacity="0.5"/>
+<text xml:space="preserve" x="268" y="94" font-size="18" fill="#6b4636" font-weight="700">Fitness room log</text>
+<rect x="820" y="72" width="300" height="36" rx="18.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="970.0" y="95.04" font-size="14" fill="#6b4636" text-anchor="middle">‹     Tue 1 Dec 2026     ›</text>
+<rect x="268" y="124" width="430" height="250" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="286" y="150" font-size="15" fill="#6b4636" font-weight="700">Camera</text>
+<rect x="286" y="162" width="394" height="196" rx="12" fill="#e6ded4"/>
+<rect x="330" y="184" width="48" height="100" rx="4" fill="none" stroke="#8fd3b6" stroke-width="2.5"/>
+<rect x="420" y="194" width="48" height="100" rx="4" fill="none" stroke="#8fd3b6" stroke-width="2.5"/>
+<rect x="560" y="204" width="48" height="100" rx="4" fill="none" stroke="#8fd3b6" stroke-width="2.5"/>
+<rect x="600" y="170" width="72" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="636" y="188" font-size="13" fill="#6b4636" text-anchor="middle" font-weight="700">4 now</text>
+<rect x="310" y="324" width="80" height="24" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="350" y="341" font-size="12" fill="#6b4636" text-anchor="middle">Room</text>
+<rect x="398" y="324" width="80" height="24" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="438" y="341" font-size="12" fill="#6b4636" text-anchor="middle">Door</text>
+<rect x="716" y="124" width="404" height="250" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="734" y="150" font-size="15" fill="#6b4636" font-weight="700">Entries</text>
+<rect x="734" y="164" width="118" height="70" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="746" y="196" font-size="18" fill="#6b4636" font-weight="700">18</text>
+<text xml:space="preserve" x="746" y="218" font-size="12" fill="#6b4636">walked in today</text>
+<rect x="862" y="164" width="118" height="70" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="874" y="196" font-size="18" fill="#6b4636" font-weight="700">7</text>
+<text xml:space="preserve" x="874" y="218" font-size="12" fill="#6b4636">peak in room</text>
+<rect x="990" y="164" width="118" height="70" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="1002" y="196" font-size="18" fill="#6b4636" font-weight="700">18:22</text>
+<text xml:space="preserve" x="1002" y="218" font-size="12" fill="#6b4636">latest entry</text>
+<rect x="734" y="250" width="110" height="108" rx="10" fill="#e6ded4"/>
+<rect x="858" y="264" width="200" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="858" y="286" width="150" height="10" rx="5.0" fill="#d3c8bb"/>
+<rect x="858" y="308" width="170" height="10" rx="5.0" fill="#d3c8bb"/>
+<text xml:space="preserve" x="858" y="344" font-size="12" fill="#6b4636" font-style="italic">photo of each entry</text>
+<rect x="268" y="390" width="852" height="150" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="286" y="416" font-size="15" fill="#6b4636" font-weight="700">Hourly overview</text>
+<rect x="300" y="502" width="30" height="12" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="315" y="532" font-size="11" fill="#6b4636" text-anchor="middle">07</text>
+<rect x="353" y="490" width="30" height="24" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="368" y="532" font-size="11" fill="#6b4636" text-anchor="middle">08</text>
+<rect x="406" y="490" width="30" height="24" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="421" y="532" font-size="11" fill="#6b4636" text-anchor="middle">09</text>
+<rect x="459" y="502" width="30" height="12" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="474" y="532" font-size="11" fill="#6b4636" text-anchor="middle">10</text>
+<rect x="512" y="514" width="30" height="2" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="527" y="532" font-size="11" fill="#6b4636" text-anchor="middle">11</text>
+<rect x="565" y="502" width="30" height="12" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="580" y="532" font-size="11" fill="#6b4636" text-anchor="middle">12</text>
+<rect x="618" y="490" width="30" height="24" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="633" y="532" font-size="11" fill="#6b4636" text-anchor="middle">13</text>
+<rect x="671" y="478" width="30" height="36" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="686" y="532" font-size="11" fill="#6b4636" text-anchor="middle">14</text>
+<rect x="724" y="490" width="30" height="24" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="739" y="532" font-size="11" fill="#6b4636" text-anchor="middle">15</text>
+<rect x="777" y="478" width="30" height="36" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="792" y="532" font-size="11" fill="#6b4636" text-anchor="middle">16</text>
+<rect x="830" y="454" width="30" height="60" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="845" y="532" font-size="11" fill="#6b4636" text-anchor="middle">17</text>
+<rect x="883" y="430" width="30" height="84" rx="5" fill="#6b4636" opacity="0.55"/>
+<text xml:space="preserve" x="898" y="532" font-size="11" fill="#6b4636" text-anchor="middle">18</text>
+<rect x="936" y="466" width="30" height="48" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="951" y="532" font-size="11" fill="#6b4636" text-anchor="middle">19</text>
+<rect x="989" y="490" width="30" height="24" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="1004" y="532" font-size="11" fill="#6b4636" text-anchor="middle">20</text>
+<rect x="1042" y="502" width="30" height="12" rx="5" fill="#8fd3b6" opacity="1"/>
+<text xml:space="preserve" x="1057" y="532" font-size="11" fill="#6b4636" text-anchor="middle">21</text>
+<path d="M290 442 H1100" fill="none" stroke="#5ea8dc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text xml:space="preserve" x="1100" y="436" font-size="12" fill="#5ea8dc" text-anchor="end">limit 6</text>
+<rect x="268" y="554" width="852" height="148" rx="20" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="286" y="580" font-size="13" fill="#6b4636" font-weight="700">Slot</text>
+<text xml:space="preserve" x="430" y="580" font-size="13" fill="#6b4636" font-weight="700">Booked</text>
+<text xml:space="preserve" x="520" y="580" font-size="13" fill="#6b4636" font-weight="700">Walked in</text>
+<text xml:space="preserve" x="630" y="580" font-size="13" fill="#6b4636" font-weight="700">Peak in room</text>
+<text xml:space="preserve" x="760" y="580" font-size="13" fill="#6b4636" font-weight="700">Status</text>
+<text xml:space="preserve" x="900" y="580" font-size="13" fill="#6b4636" font-weight="700">Photos</text>
+<text xml:space="preserve" x="990" y="580" font-size="13" fill="#6b4636" font-weight="700">Note</text>
+<path d="M280 590 H1108" fill="none" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="286" y="614" font-size="13" fill="#6b4636">17:00–18:00</text>
+<rect x="430" y="597" width="50" height="24" rx="8" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="455" y="614" font-size="13" fill="#6b4636" text-anchor="middle">4</text>
+<text xml:space="preserve" x="545" y="614" font-size="13" fill="#6b4636" text-anchor="middle">4</text>
+<text xml:space="preserve" x="670" y="614" font-size="13" fill="#6b4636" text-anchor="middle">4</text>
+<rect x="760" y="597" width="110" height="24" rx="12" fill="#8fd3b6"/>
+<text xml:space="preserve" x="815" y="614" font-size="12" fill="#6b4636" text-anchor="middle" font-weight="700">Normal</text>
+<rect x="990" y="605" width="90" height="8" rx="4.0" fill="#d3c8bb"/>
+<text xml:space="preserve" x="286" y="644" font-size="13" fill="#6b4636">18:00–19:00</text>
+<rect x="430" y="627" width="50" height="24" rx="8" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="455" y="644" font-size="13" fill="#6b4636" text-anchor="middle">5</text>
+<text xml:space="preserve" x="545" y="644" font-size="13" fill="#6b4636" text-anchor="middle">6</text>
+<text xml:space="preserve" x="670" y="644" font-size="13" fill="#6b4636" text-anchor="middle" font-weight="700">7</text>
+<rect x="760" y="627" width="110" height="24" rx="12" fill="#ffffff" stroke="#6b4636" stroke-width="2"/>
+<text xml:space="preserve" x="815" y="644" font-size="12" fill="#6b4636" text-anchor="middle" font-weight="700">Over limit</text>
+<rect x="900" y="627" width="24" height="24" rx="5" fill="#e6ded4"/>
+<rect x="930" y="627" width="24" height="24" rx="5" fill="#e6ded4"/>
+<rect x="990" y="635" width="90" height="8" rx="4.0" fill="#d3c8bb"/>
+<text xml:space="preserve" x="286" y="674" font-size="13" fill="#6b4636">19:00–20:00</text>
+<rect x="430" y="657" width="50" height="24" rx="8" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="455" y="674" font-size="13" fill="#6b4636" text-anchor="middle">3</text>
+<text xml:space="preserve" x="545" y="674" font-size="13" fill="#6b4636" text-anchor="middle">5</text>
+<text xml:space="preserve" x="670" y="674" font-size="13" fill="#6b4636" text-anchor="middle">4</text>
+<rect x="760" y="657" width="110" height="24" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="815" y="674" font-size="12" fill="#6b4636" text-anchor="middle" font-weight="700">Over booking</text>
+<rect x="990" y="665" width="90" height="8" rx="4.0" fill="#d3c8bb"/>
+<circle cx="500" cy="599" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="500" y="604" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<circle cx="886" cy="599" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="886" y="604" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text xml:space="preserve" x="268" y="746" font-size="14" fill="#5ea8dc">1  staff key in bookings / paid per slot    2  each slot is compared with bookings and the limit; evidence photos open in a viewer</text></svg>

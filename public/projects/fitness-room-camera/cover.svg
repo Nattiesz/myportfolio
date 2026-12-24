@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="'Noto Sans Thai', 'Quicksand', system-ui, -apple-system, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8F3F0"/><stop offset="1" stop-color="#D5EAE6"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B5563"/><stop offset="1" stop-color="#3B4450"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E343C"/><stop offset="1" stop-color="#22272D"/></linearGradient>
+<linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B7C8C"/><stop offset=".5" stop-color="#55667A"/><stop offset="1" stop-color="#4A5A6C"/></linearGradient>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1f3a36" flood-opacity=".16"/></filter>
+<clipPath id="cam"><rect x="70" y="120" width="960" height="640" rx="26"/></clipPath>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<text x="70" y="78" font-size="30" font-weight="700" fill="#24423D">Fitness Room · People Counter</text>
+<rect x="1336" y="50" width="194" height="40" rx="20" fill="#fff"/><circle cx="1360" cy="70" r="7" fill="#E05A55"/><text x="1376" y="77" font-size="18" font-weight="600" fill="#24423D">LIVE · ROOM CAM</text>
+<g filter="url(#sh)"><rect x="70" y="120" width="960" height="640" rx="26" fill="#2B3138"/></g>
+<g clip-path="url(#cam)">
+<rect x="70" y="120" width="960" height="380" fill="url(#wall)"/>
+<polygon points="70,500 1030,500 1030,760 70,760" fill="url(#floor)"/>
+<line x1="550" y1="420" x2="0" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="120" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="240" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="360" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="480" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="600" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="720" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="840" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="960" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<line x1="550" y1="420" x2="1080" y2="760" stroke="#3A414A" stroke-width="2" opacity=".6"/>
+<rect x="690" y="170" width="300" height="330" rx="6" fill="url(#mirror)" stroke="#8A98A6" stroke-width="4"/>
+<line x1="840" y1="170" x2="840" y2="500" stroke="#8A98A6" stroke-width="3"/>
+<polygon points="720,190 770,190 710,300" fill="#fff" opacity=".10"/><polygon points="870,190 900,190 850,260" fill="#fff" opacity=".10"/>
+<rect x="140" y="330" width="230" height="16" rx="5" fill="#5B6573"/><rect x="140" y="390" width="230" height="16" rx="5" fill="#5B6573"/>
+<rect x="150" y="330" width="12" height="150" fill="#4A535F"/><rect x="348" y="330" width="12" height="150" fill="#4A535F"/>
+<rect x="170" y="314" width="26" height="16" rx="6" fill="#262B31"/><rect x="170" y="374" width="26" height="16" rx="6" fill="#262B31"/>
+<rect x="206" y="314" width="26" height="16" rx="6" fill="#262B31"/><rect x="206" y="374" width="26" height="16" rx="6" fill="#262B31"/>
+<rect x="242" y="314" width="26" height="16" rx="6" fill="#262B31"/><rect x="242" y="374" width="26" height="16" rx="6" fill="#262B31"/>
+<rect x="278" y="314" width="26" height="16" rx="6" fill="#262B31"/><rect x="278" y="374" width="26" height="16" rx="6" fill="#262B31"/>
+<rect x="314" y="314" width="26" height="16" rx="6" fill="#262B31"/><rect x="314" y="374" width="26" height="16" rx="6" fill="#262B31"/>
+<rect x="400" y="350" width="120" height="22" rx="10" fill="#1F2429"/><rect x="430" y="300" width="16" height="140" rx="6" fill="#1F2429"/><rect x="408" y="290" width="70" height="22" rx="10" fill="#1F2429"/><rect x="470" y="372" width="14" height="80" fill="#1F2429"/>
+<g opacity="1.0"><rect x="270.1" y="588.9" width="23.0" height="111.1" rx="10.3" fill="#2F3A4A"/><rect x="306.9" y="588.9" width="23.0" height="111.1" rx="10.3" fill="#2F3A4A"/><rect x="256.3" y="488.4" width="87.4" height="111.1" rx="29.9" fill="#8FD3B6"/><rect x="237.9" y="499.0" width="20.7" height="84.6" rx="10.3" fill="#8FD3B6"/><rect x="341.4" y="499.0" width="20.7" height="84.6" rx="10.3" fill="#8FD3B6"/><circle cx="300" cy="461.9" r="27.6" fill="#E9C3A5"/><path d="M272.4,456.7 a27.6,27.6 0 0 1 55.2,0 z" fill="#3A2A24"/></g>
+<g opacity="1.0"><rect x="615.3" y="508.2" width="19.0" height="91.8" rx="8.5" fill="#2F3A4A"/><rect x="645.7" y="508.2" width="19.0" height="91.8" rx="8.5" fill="#2F3A4A"/><rect x="603.9" y="425.2" width="72.2" height="91.8" rx="24.7" fill="#F2A7B8"/><rect x="588.7" y="433.9" width="17.1" height="69.9" rx="8.5" fill="#F2A7B8"/><rect x="674.2" y="433.9" width="17.1" height="69.9" rx="8.5" fill="#F2A7B8"/><circle cx="640" cy="403.4" r="22.8" fill="#E9C3A5"/><path d="M617.2,399.0 a22.8,22.8 0 0 1 45.6,0 z" fill="#3A2A24"/></g>
+<g opacity="0.55"><rect x="888.9" y="410.1" width="12.4" height="59.9" rx="5.6" fill="#2F3A4A"/><rect x="908.7" y="410.1" width="12.4" height="59.9" rx="5.6" fill="#2F3A4A"/><rect x="881.4" y="355.9" width="47.1" height="59.9" rx="16.1" fill="#F2A7B8"/><rect x="871.5" y="361.6" width="11.2" height="45.6" rx="5.6" fill="#F2A7B8"/><rect x="927.3" y="361.6" width="11.2" height="45.6" rx="5.6" fill="#F2A7B8"/><circle cx="905" cy="341.7" r="14.9" fill="#E9C3A5"/><path d="M890.1,338.8 a14.9,14.9 0 0 1 29.8,0 z" fill="#3A2A24"/></g>
+</g>
+<rect x="232" y="420" width="140" height="292" rx="10" fill="none" stroke="#2FB38A" stroke-width="5"/><rect x="230" y="384" width="136" height="32" rx="9" fill="#2FB38A"/><text x="242" y="407" font-size="18" font-weight="700" fill="#fff">person 0.93</text>
+<rect x="582" y="370" width="118" height="240" rx="10" fill="none" stroke="#2FB38A" stroke-width="5"/><rect x="580" y="334" width="136" height="32" rx="9" fill="#2FB38A"/><text x="592" y="357" font-size="18" font-weight="700" fill="#fff">person 0.88</text>
+<rect x="866" y="322" width="80" height="156" rx="10" fill="none" stroke="#9AA6B2" stroke-width="5" stroke-dasharray="12 8"/><rect x="720" y="286" width="228" height="32" rx="9" fill="#9AA6B2"/><text x="732" y="309" font-size="18" font-weight="700" fill="#fff">reflection · dropped</text>
+<rect x="396" y="276" width="132" height="186" rx="10" fill="none" stroke="#E07B6F" stroke-width="5" stroke-dasharray="12 8"/><rect x="394" y="240" width="289" height="32" rx="9" fill="#E07B6F"/><text x="406" y="263" font-size="18" font-weight="700" fill="#fff">machine · fixed in round 4</text><line x1="404" y1="454" x2="520" y2="284" stroke="#E07B6F" stroke-width="5" stroke-linecap="round"/>
+<rect x="94" y="716" width="250" height="30" rx="8" fill="#000" opacity=".35"/><text x="108" y="737" font-size="16" fill="#E7EEF0">12 DEC 2026 · 10:42:16</text>
+<text x="1006" y="737" font-size="16" text-anchor="end" fill="#E7EEF0" opacity=".8">illustration</text>
+<g filter="url(#sh)"><rect x="1070" y="120" width="460" height="200" rx="24" fill="#fff" opacity=".92"/></g>
+<text x="1100" y="168" font-size="17" font-weight="700" letter-spacing="2" fill="#7E9993">IN THE ROOM NOW</text>
+<text x="1100" y="268" font-size="96" font-weight="700" fill="#24423D">2</text><text x="1170" y="266" font-size="26" fill="#5E7A74">/ 8 limit</text>
+<rect x="1380" y="150" width="120" height="36" rx="18" fill="#DDF3EA"/><text x="1440" y="174" font-size="17" font-weight="700" text-anchor="middle" fill="#2F8F6E">Normal</text>
+<g filter="url(#sh)"><rect x="1070" y="340" width="460" height="200" rx="24" fill="#fff" opacity=".92"/></g>
+<text x="1100" y="388" font-size="17" font-weight="700" letter-spacing="2" fill="#7E9993">PEAK PER HOUR</text>
+<rect x="1102" y="498" width="26" height="14" rx="7" fill="#8FD3B6"/>
+<rect x="1142" y="484" width="26" height="28" rx="7" fill="#8FD3B6"/>
+<rect x="1182" y="470" width="26" height="42" rx="7" fill="#8FD3B6"/>
+<rect x="1222" y="484" width="26" height="28" rx="7" fill="#8FD3B6"/>
+<rect x="1262" y="456" width="26" height="56" rx="7" fill="#8FD3B6"/>
+<rect x="1302" y="428" width="26" height="84" rx="7" fill="#E7B85C"/>
+<rect x="1342" y="442" width="26" height="70" rx="7" fill="#8FD3B6"/>
+<rect x="1382" y="470" width="26" height="42" rx="7" fill="#8FD3B6"/>
+<rect x="1422" y="484" width="26" height="28" rx="7" fill="#8FD3B6"/>
+<rect x="1462" y="484" width="26" height="28" rx="7" fill="#8FD3B6"/>
+<g filter="url(#sh)"><rect x="1070" y="560" width="460" height="200" rx="24" fill="#fff" opacity=".92"/></g>
+<text x="1100" y="608" font-size="17" font-weight="700" letter-spacing="2" fill="#7E9993">MODEL · VAL mAP50</text>
+<polyline points="1110,712.7 1230,675.5 1350,647.3 1470,640.0" fill="none" stroke="#2FB38A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1110" cy="712.7" r="7" fill="#fff" stroke="#2FB38A" stroke-width="4"/>
+<circle cx="1230" cy="675.5" r="7" fill="#fff" stroke="#2FB38A" stroke-width="4"/>
+<circle cx="1350" cy="647.3" r="7" fill="#fff" stroke="#2FB38A" stroke-width="4"/>
+<circle cx="1470" cy="640.0" r="7" fill="#fff" stroke="#2FB38A" stroke-width="4"/>
+<text x="1110" y="742.7" font-size="17" font-weight="700" text-anchor="middle" fill="#5E7A74">0.839</text>
+<text x="1470" y="624.0" font-size="19" font-weight="700" text-anchor="middle" fill="#24423D">0.919</text>
+<text x="70" y="840" font-size="20" fill="#5E7A74">Fine-tuned RT-DETR on the room's own footage · mirrors, machines and infrared handled</text>
+</svg>

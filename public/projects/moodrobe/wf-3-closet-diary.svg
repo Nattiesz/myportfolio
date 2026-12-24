@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="760" fill="#f7f3ee"/><text xml:space="preserve" x="225.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Closet</text>
+<rect x="75" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="180.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<text xml:space="preserve" x="99" y="174" font-size="15" fill="#6b4636" font-weight="700">moodrobe</text>
+<circle cx="339" cy="168" r="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="105" y="666" width="240" height="46" rx="23" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="135.0" cy="683" r="7" fill="#d3c8bb"/>
+<rect x="171.0" y="672" width="48.0" height="34" rx="17" fill="#8fd3b6"/>
+<circle cx="195.0" cy="683" r="7" fill="#ffffff"/>
+<circle cx="255.0" cy="683" r="7" fill="#d3c8bb"/>
+<circle cx="315.0" cy="683" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="600.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Add a piece</text>
+<rect x="450" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="555.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<text xml:space="preserve" x="474" y="174" font-size="15" fill="#6b4636" font-weight="700">moodrobe</text>
+<circle cx="714" cy="168" r="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="975.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Diary</text>
+<rect x="825" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="930.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<text xml:space="preserve" x="849" y="174" font-size="15" fill="#6b4636" font-weight="700">moodrobe</text>
+<circle cx="1089" cy="168" r="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="855" y="666" width="240" height="46" rx="23" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="885.0" cy="683" r="7" fill="#d3c8bb"/>
+<circle cx="945.0" cy="683" r="7" fill="#d3c8bb"/>
+<circle cx="1005.0" cy="683" r="7" fill="#d3c8bb"/>
+<rect x="1041.0" y="672" width="48.0" height="34" rx="17" fill="#8fd3b6"/>
+<circle cx="1065.0" cy="683" r="7" fill="#ffffff"/>
+<text xml:space="preserve" x="99" y="218" font-size="18" fill="#6b4636" font-weight="700">Closet</text>
+<text xml:space="preserve" x="99" y="238" font-size="13" fill="#6b4636" font-style="italic">24 pieces &amp; counting</text>
+<rect x="99" y="252" width="140" height="32" rx="16.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="169.0" y="272.68" font-size="13" fill="#6b4636" text-anchor="middle" font-weight="700">+ Add a piece</text>
+<rect x="99" y="298" width="44.2" height="24" rx="12.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="121.1" y="314.5" font-size="12" fill="#6b4636" text-anchor="middle">All</text>
+<rect x="149.2" y="298" width="44.2" height="24" rx="12.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="171.29999999999998" y="314.5" font-size="12" fill="#6b4636" text-anchor="middle">Top</text>
+<rect x="199.39999999999998" y="298" width="66.4" height="24" rx="12.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="232.59999999999997" y="314.5" font-size="12" fill="#6b4636" text-anchor="middle">Bottom</text>
+<rect x="271.79999999999995" y="298" width="59.0" height="24" rx="12.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="301.29999999999995" y="314.5" font-size="12" fill="#6b4636" text-anchor="middle">Shoes</text>
+<rect x="99" y="338" width="124" height="150" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="105" y="344" width="112" height="80" rx="12" fill="#e6ded4"/>
+<rect x="151" y="350" width="60" height="20" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="181" y="364" font-size="11" fill="#6b4636" text-anchor="middle">worn ×3</text>
+<rect x="109" y="434" width="80" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="109" y="452" width="90" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="154.0" y="469.32" font-size="12" fill="#6b4636" text-anchor="middle">Style it ✦</text>
+<rect x="231" y="338" width="124" height="150" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="237" y="344" width="112" height="80" rx="12" fill="#e6ded4"/>
+<rect x="241" y="434" width="80" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="241" y="452" width="90" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="286.0" y="469.32" font-size="12" fill="#6b4636" text-anchor="middle">Style it ✦</text>
+<rect x="99" y="496" width="124" height="150" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="105" y="502" width="112" height="80" rx="12" fill="#e6ded4"/>
+<rect x="151" y="508" width="60" height="20" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="181" y="522" font-size="11" fill="#6b4636" text-anchor="middle">worn ×3</text>
+<rect x="109" y="592" width="80" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="109" y="610" width="90" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="154.0" y="627.32" font-size="12" fill="#6b4636" text-anchor="middle">Style it ✦</text>
+<rect x="231" y="496" width="124" height="150" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="237" y="502" width="112" height="80" rx="12" fill="#e6ded4"/>
+<rect x="241" y="592" width="80" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="241" y="610" width="90" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="286.0" y="627.32" font-size="12" fill="#6b4636" text-anchor="middle">Style it ✦</text>
+<rect x="452" y="150" width="296" height="576" rx="34" fill="#6b4636" opacity="0.12"/>
+<rect x="464" y="174" width="272" height="532" rx="24" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="480" y="206" font-size="16" fill="#6b4636" font-weight="700">Add a piece</text>
+<rect x="480" y="220" width="240" height="150" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2" stroke-dasharray="6 5"/>
+<text xml:space="preserve" x="600" y="290" font-size="14" fill="#6b4636" text-anchor="middle" font-style="italic">drop a photo</text>
+<rect x="530" y="306" width="140" height="8" rx="4.0" fill="#d3c8bb"/>
+<rect x="480" y="380" width="160" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="560" y="400" font-size="13" fill="#6b4636" text-anchor="middle">Cut background</text>
+<circle cx="660" cy="395" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="660" y="400" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="480" y="428" font-size="12" fill="#6b4636">Name</text>
+<rect x="480" y="434" width="240" height="30" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="480" y="482" font-size="12" fill="#6b4636">Category · Colour</text>
+<rect x="480" y="488" width="240" height="30" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="480" y="536" font-size="12" fill="#6b4636">Price</text>
+<rect x="480" y="542" width="240" height="30" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="480" y="590" font-size="12" fill="#6b4636">Link</text>
+<rect x="480" y="596" width="240" height="30" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<rect x="540" y="654" width="84" height="32" rx="16.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="582.0" y="674.68" font-size="13" fill="#6b4636" text-anchor="middle">Cancel</text>
+<rect x="634" y="654" width="86" height="32" rx="16.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="677.0" y="674.68" font-size="13" fill="#6b4636" text-anchor="middle" font-weight="700">Save</text>
+<text xml:space="preserve" x="849" y="218" font-size="18" fill="#6b4636" font-weight="700">Diary</text>
+<rect x="849" y="230" width="150" height="30" rx="15.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="924.0" y="249.32" font-size="12" fill="#6b4636" text-anchor="middle" font-weight="700">+ Log today's fit</text>
+<rect x="849" y="272" width="124" height="52" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="859" y="292" font-size="11" fill="#6b4636">Avg score</text>
+<text xml:space="preserve" x="859" y="312" font-size="14" fill="#6b4636" font-weight="700">8.2</text>
+<rect x="981" y="272" width="124" height="52" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="991" y="292" font-size="11" fill="#6b4636">Looks</text>
+<text xml:space="preserve" x="991" y="312" font-size="14" fill="#6b4636" font-weight="700">12</text>
+<rect x="849" y="332" width="124" height="52" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="859" y="352" font-size="11" fill="#6b4636">Best look</text>
+<text xml:space="preserve" x="859" y="372" font-size="14" fill="#6b4636" font-weight="700">Café day</text>
+<rect x="981" y="332" width="124" height="52" rx="14" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="991" y="352" font-size="11" fill="#6b4636">Most worn</text>
+<text xml:space="preserve" x="991" y="372" font-size="14" fill="#6b4636" font-weight="700">Cardigan</text>
+<rect x="849" y="394" width="256" height="158" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="867" y="412" font-size="11" fill="#6b4636" text-anchor="middle">S</text>
+<text xml:space="preserve" x="902" y="412" font-size="11" fill="#6b4636" text-anchor="middle">M</text>
+<text xml:space="preserve" x="937" y="412" font-size="11" fill="#6b4636" text-anchor="middle">T</text>
+<text xml:space="preserve" x="972" y="412" font-size="11" fill="#6b4636" text-anchor="middle">W</text>
+<text xml:space="preserve" x="1007" y="412" font-size="11" fill="#6b4636" text-anchor="middle">T</text>
+<text xml:space="preserve" x="1042" y="412" font-size="11" fill="#6b4636" text-anchor="middle">F</text>
+<text xml:space="preserve" x="1077" y="412" font-size="11" fill="#6b4636" text-anchor="middle">S</text>
+<rect x="855" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="890" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="925" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="960" y="422" width="26" height="21" rx="6" fill="#e6ded4"/>
+<rect x="995" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1030" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1065" y="422" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="855" y="447" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="890" y="447" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="925" y="447" width="26" height="21" rx="6" fill="#e6ded4"/>
+<rect x="960" y="447" width="26" height="21" rx="6" fill="#e6ded4"/>
+<circle cx="982" cy="451" r="6" fill="#8fd3b6"/>
+<rect x="995" y="447" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1030" y="447" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1065" y="447" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="855" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="890" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="925" y="472" width="26" height="21" rx="6" fill="#e6ded4"/>
+<rect x="960" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="995" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1030" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1065" y="472" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="855" y="497" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="890" y="497" width="26" height="21" rx="6" fill="#e6ded4"/>
+<circle cx="912" cy="501" r="6" fill="#8fd3b6"/>
+<rect x="925" y="497" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="960" y="497" width="26" height="21" rx="6" fill="#e6ded4"/>
+<rect x="995" y="497" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1030" y="497" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1065" y="497" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="855" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="890" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="925" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="960" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="995" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1030" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<rect x="1065" y="522" width="26" height="21" rx="6" fill="#f2ece5"/>
+<text xml:space="preserve" x="849" y="576" font-size="15" fill="#6b4636" font-weight="700">This month</text>
+<rect x="849" y="586" width="124" height="64" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="857" y="594" width="108" height="36" rx="6" fill="#e6ded4"/>
+<rect x="857" y="638" width="60" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="981" y="586" width="124" height="64" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="989" y="594" width="108" height="36" rx="6" fill="#e6ded4"/>
+<rect x="989" y="638" width="60" height="7" rx="3.5" fill="#d3c8bb"/></svg>

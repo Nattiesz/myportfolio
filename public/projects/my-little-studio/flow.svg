@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="420" fill="#f7f3ee"/><text xml:space="preserve" x="600" y="40" font-size="18" fill="#6b4636" text-anchor="middle" font-weight="700">A visit to my little studio</text>
+<rect x="190.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#8fd3b6" stroke-width="2"/>
+<circle cx="216.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="216.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="238.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Step into the room</text>
+<text xml:space="preserve" x="208.0" y="130" font-size="14" fill="#6b4636">a cozy desk scene, day or</text>
+<text xml:space="preserve" x="208.0" y="148" font-size="14" fill="#6b4636">night</text>
+<rect x="480.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="506.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="506.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">2</text>
+<text xml:space="preserve" x="528.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Look around</text>
+<text xml:space="preserve" x="498.0" y="130" font-size="14" fill="#6b4636">hover or tap an object to</text>
+<text xml:space="preserve" x="498.0" y="148" font-size="14" fill="#6b4636">see its label</text>
+<rect x="770.0" y="70" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="796.0" cy="98" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="796.0" y="103" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">3</text>
+<text xml:space="preserve" x="818.0" y="104" font-size="16" fill="#6b4636" font-weight="700">Open a spot</text>
+<text xml:space="preserve" x="788.0" y="130" font-size="14" fill="#6b4636">a panel slides in with that</text>
+<text xml:space="preserve" x="788.0" y="148" font-size="14" fill="#6b4636">shelf's projects</text>
+<rect x="770.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="796.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="796.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">4</text>
+<text xml:space="preserve" x="818.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Read a case study</text>
+<text xml:space="preserve" x="788.0" y="305" font-size="14" fill="#6b4636">cover, facts, problem,</text>
+<text xml:space="preserve" x="788.0" y="323" font-size="14" fill="#6b4636">process, wireframes</text>
+<rect x="480.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="506.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="506.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">5</text>
+<text xml:space="preserve" x="528.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Switch language</text>
+<text xml:space="preserve" x="498.0" y="305" font-size="14" fill="#6b4636">Thai or English with one</text>
+<text xml:space="preserve" x="498.0" y="323" font-size="14" fill="#6b4636">button</text>
+<rect x="190.0" y="245" width="240" height="100" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="216.0" cy="273" r="14" fill="#8fd3b6"/>
+<text xml:space="preserve" x="216.0" y="278" font-size="14" fill="#6b4636" text-anchor="middle" font-weight="700">6</text>
+<text xml:space="preserve" x="238.0" y="279" font-size="16" fill="#6b4636" font-weight="700">Back to the room</text>
+<text xml:space="preserve" x="208.0" y="305" font-size="14" fill="#6b4636">or jump to more projects</text>
+<text xml:space="preserve" x="208.0" y="323" font-size="14" fill="#6b4636">below</text>
+<line x1="434.0" y1="120.0" x2="474.0" y2="120.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="724.0" y1="120.0" x2="764.0" y2="120.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="890.0" y1="174" x2="890.0" y2="239" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="766.0" y1="295.0" x2="726.0" y2="295.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="476.0" y1="295.0" x2="436.0" y2="295.0" stroke="#6b4636" stroke-width="2" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="600" y="400" font-size="14" fill="#5ea8dc" text-anchor="middle">any time: switch day / night, flip the lamp, pet the cat, or open the Explore menu</text></svg>

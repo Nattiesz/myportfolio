@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Quicksand, Mali, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b4636"/></marker></defs><rect width="1200" height="760" fill="#f7f3ee"/><text xml:space="preserve" x="225.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Photo → calories</text>
+<rect x="75" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="180.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<circle cx="107" cy="168" r="12" fill="#8fd3b6"/>
+<text xml:space="preserve" x="127" y="174" font-size="15" fill="#6b4636" font-weight="700">Calicat</text>
+<rect x="265" y="156" width="90" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="310" y="174" font-size="12" fill="#6b4636" text-anchor="middle">1,600 kcal</text>
+<rect x="89" y="668" width="272" height="46" rx="23" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="95.0" y="674" width="42.4" height="34" rx="17" fill="#8fd3b6"/>
+<circle cx="116.2" cy="685" r="7" fill="#ffffff"/>
+<text xml:space="preserve" x="116.2" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Plan</text>
+<circle cx="170.6" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="170.6" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Menu</text>
+<circle cx="225.0" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="225.0" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Shop</text>
+<circle cx="279.4" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="279.4" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Fridge</text>
+<circle cx="333.8" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="333.8" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Me</text>
+<rect x="77" y="150" width="296" height="512" rx="30" fill="#6b4636" opacity="0.1"/>
+<rect x="89" y="194" width="272" height="470" rx="22" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="103" y="224" font-size="14" fill="#6b4636" font-weight="700">Count calories from a photo</text>
+<rect x="103" y="236" width="88.60000000000001" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="147.3" y="251.5" font-size="11" fill="#6b4636" text-anchor="middle">Breakfast</text>
+<rect x="196.60000000000002" y="236" width="59.0" height="22" rx="11.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="226.10000000000002" y="251.5" font-size="11" fill="#6b4636" text-anchor="middle">Lunch</text>
+<rect x="260.6" y="236" width="66.4" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="293.8" y="251.5" font-size="11" fill="#6b4636" text-anchor="middle">Dinner</text>
+<rect x="103" y="270" width="74" height="74" rx="12" fill="#e6ded4"/>
+<rect x="185" y="270" width="74" height="74" rx="12" fill="#e6ded4"/>
+<rect x="267" y="270" width="74" height="74" rx="12" fill="#e6ded4"/>
+<rect x="103" y="354" width="244" height="30" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="115" y="374" font-size="12" fill="#6b4636">Hint: less rice, no egg</text>
+<text xml:space="preserve" x="103" y="410" font-size="14" fill="#6b4636" font-weight="700">Basil chicken on rice</text>
+<text xml:space="preserve" x="103" y="436" font-size="12" fill="#6b4636">Rice</text>
+<text xml:space="preserve" x="347" y="436" font-size="12" fill="#6b4636" text-anchor="end">240 kcal</text>
+<text xml:space="preserve" x="103" y="460" font-size="12" fill="#6b4636">Basil chicken</text>
+<text xml:space="preserve" x="347" y="460" font-size="12" fill="#6b4636" text-anchor="end">310 kcal</text>
+<text xml:space="preserve" x="103" y="484" font-size="12" fill="#6b4636">Fried egg</text>
+<text xml:space="preserve" x="347" y="484" font-size="12" fill="#6b4636" text-anchor="end">90 kcal</text>
+<text xml:space="preserve" x="103" y="520" font-size="15" fill="#6b4636" font-weight="700">Total 640 kcal</text>
+<text xml:space="preserve" x="235" y="520" font-size="12" fill="#6b4636">I ate</text>
+<rect x="271" y="504" width="76" height="26" rx="13.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="309.0" y="521.32" font-size="12" fill="#6b4636" text-anchor="middle">− ×1 +</text>
+<rect x="103" y="546" width="116" height="32" rx="16.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="161.0" y="566.32" font-size="12" fill="#6b4636" text-anchor="middle">Edit first</text>
+<rect x="227" y="546" width="120" height="32" rx="16.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="287.0" y="566.32" font-size="12" fill="#6b4636" text-anchor="middle" font-weight="700">Save to lunch</text>
+<circle cx="335" cy="219" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="335" y="224" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text xml:space="preserve" x="103" y="604" font-size="11" fill="#6b4636" font-style="italic">uses your own Gemini or Claude key</text>
+<text xml:space="preserve" x="600.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Profile</text>
+<rect x="450" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="555.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<circle cx="482" cy="168" r="12" fill="#8fd3b6"/>
+<text xml:space="preserve" x="502" y="174" font-size="15" fill="#6b4636" font-weight="700">Calicat</text>
+<rect x="640" y="156" width="90" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="685" y="174" font-size="12" fill="#6b4636" text-anchor="middle">1,600 kcal</text>
+<rect x="464" y="668" width="272" height="46" rx="23" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="491.2" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="491.2" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Plan</text>
+<circle cx="545.6" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="545.6" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Menu</text>
+<circle cx="600.0" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="600.0" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Shop</text>
+<circle cx="654.4000000000001" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="654.4000000000001" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Fridge</text>
+<rect x="687.6" y="674" width="42.4" height="34" rx="17" fill="#8fd3b6"/>
+<circle cx="708.8000000000001" cy="685" r="7" fill="#ffffff"/>
+<text xml:space="preserve" x="708.8000000000001" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Me</text>
+<circle cx="500" cy="224" r="26" fill="#e6ded4"/>
+<text xml:space="preserve" x="536" y="220" font-size="16" fill="#6b4636" font-weight="700">Ploy</text>
+<text xml:space="preserve" x="536" y="238" font-size="12" fill="#6b4636">BMI 21.3 · normal</text>
+<rect x="470" y="262" width="260" height="92" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="482" y="286" font-size="13" fill="#6b4636" font-weight="700">Daily goal</text>
+<rect x="482" y="298" width="36" height="36" rx="18.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="500.0" y="321.04" font-size="14" fill="#6b4636" text-anchor="middle">−</text>
+<text xml:space="preserve" x="600" y="322" font-size="17" fill="#6b4636" text-anchor="middle" font-weight="700">1,600 kcal</text>
+<rect x="682" y="298" width="36" height="36" rx="18.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="700.0" y="321.04" font-size="14" fill="#6b4636" text-anchor="middle">+</text>
+<rect x="470" y="364" width="260" height="140" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="482" y="388" font-size="13" fill="#6b4636" font-weight="700">Calories that fit me</text>
+<rect x="482" y="398" width="114" height="28" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="492" y="417" font-size="12" fill="#6b4636">Sex</text>
+<rect x="604" y="398" width="114" height="28" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="614" y="417" font-size="12" fill="#6b4636">Age</text>
+<rect x="482" y="432" width="114" height="28" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="492" y="451" font-size="12" fill="#6b4636">Height</text>
+<rect x="604" y="432" width="114" height="28" rx="10" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="614" y="451" font-size="12" fill="#6b4636">Weight</text>
+<rect x="482" y="468" width="59.0" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="511.5" y="483.5" font-size="11" fill="#6b4636" text-anchor="middle">Light</text>
+<rect x="546.0" y="468" width="81.2" height="22" rx="11.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="586.6" y="483.5" font-size="11" fill="#6b4636" text-anchor="middle">Moderate</text>
+<rect x="632.2" y="468" width="66.4" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="665.4000000000001" y="483.5" font-size="11" fill="#6b4636" text-anchor="middle">Active</text>
+<rect x="470" y="514" width="260" height="100" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="482" y="538" font-size="13" fill="#6b4636" font-weight="700">Allergies &amp; dislikes</text>
+<rect x="482" y="548" width="81.2" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="522.6" y="563.5" font-size="11" fill="#6b4636" text-anchor="middle">Shrimp ✕</text>
+<rect x="568.2" y="548" width="81.2" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="608.8000000000001" y="563.5" font-size="11" fill="#6b4636" text-anchor="middle">Peanut ✕</text>
+<rect x="482" y="578" width="88.60000000000001" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="526.3" y="593.5" font-size="11" fill="#6b4636" text-anchor="middle">Coriander</text>
+<rect x="575.6" y="578" width="59.0" height="22" rx="11.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="605.1" y="593.5" font-size="11" fill="#6b4636" text-anchor="middle">+ Add</text>
+<rect x="470" y="628" width="124" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="532.0" y="647.32" font-size="12" fill="#6b4636" text-anchor="middle">Back up</text>
+<rect x="606" y="628" width="124" height="30" rx="15.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text xml:space="preserve" x="668.0" y="647.32" font-size="12" fill="#6b4636" text-anchor="middle">Import</text>
+<circle cx="710" cy="383" r="11" fill="#5ea8dc"/>
+<text xml:space="preserve" x="710" y="388" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text xml:space="preserve" x="975.0" y="96" font-size="16" fill="#6b4636" text-anchor="middle" font-weight="700">Water history</text>
+<rect x="825" y="110" width="300" height="620" rx="36" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="930.0" y="122" width="90" height="16" rx="8" fill="#e6ded4"/>
+<circle cx="857" cy="168" r="12" fill="#8fd3b6"/>
+<text xml:space="preserve" x="877" y="174" font-size="15" fill="#6b4636" font-weight="700">Calicat</text>
+<rect x="1015" y="156" width="90" height="26" rx="13" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="1060" y="174" font-size="12" fill="#6b4636" text-anchor="middle">1,600 kcal</text>
+<rect x="839" y="668" width="272" height="46" rx="23" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="845.0" y="674" width="42.4" height="34" rx="17" fill="#8fd3b6"/>
+<circle cx="866.2" cy="685" r="7" fill="#ffffff"/>
+<text xml:space="preserve" x="866.2" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Plan</text>
+<circle cx="920.6" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="920.6" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Menu</text>
+<circle cx="975.0" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="975.0" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Shop</text>
+<circle cx="1029.4" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="1029.4" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Fridge</text>
+<circle cx="1083.8" cy="685" r="7" fill="#d3c8bb"/>
+<text xml:space="preserve" x="1083.8" y="706" font-size="11" fill="#6b4636" text-anchor="middle">Me</text>
+<text xml:space="preserve" x="845" y="218" font-size="18" fill="#6b4636" font-weight="700">Water history</text>
+<rect x="845" y="232" width="66.4" height="24" rx="12.0" fill="#8fd3b6"/>
+<text xml:space="preserve" x="878.2" y="248.5" font-size="12" fill="#6b4636" text-anchor="middle">7 days</text>
+<rect x="917.4" y="232" width="73.80000000000001" height="24" rx="12.0" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="954.3" y="248.5" font-size="12" fill="#6b4636" text-anchor="middle">30 days</text>
+<rect x="845" y="270" width="260" height="200" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="865" y="332.0" width="22" height="112.0" rx="6" fill="#e6ded4"/>
+<text xml:space="preserve" x="876" y="462" font-size="11" fill="#6b4636" text-anchor="middle">M</text>
+<rect x="899" y="304.0" width="22" height="140.0" rx="6" fill="#8fd3b6"/>
+<text xml:space="preserve" x="910" y="462" font-size="11" fill="#6b4636" text-anchor="middle">T</text>
+<rect x="933" y="360.0" width="22" height="84.0" rx="6" fill="#e6ded4"/>
+<text xml:space="preserve" x="944" y="462" font-size="11" fill="#6b4636" text-anchor="middle">W</text>
+<rect x="967" y="304.0" width="22" height="140.0" rx="6" fill="#8fd3b6"/>
+<text xml:space="preserve" x="978" y="462" font-size="11" fill="#6b4636" text-anchor="middle">T</text>
+<rect x="1001" y="318.0" width="22" height="126.0" rx="6" fill="#e6ded4"/>
+<text xml:space="preserve" x="1012" y="462" font-size="11" fill="#6b4636" text-anchor="middle">F</text>
+<rect x="1035" y="381.0" width="22" height="63.0" rx="6" fill="#e6ded4"/>
+<text xml:space="preserve" x="1046" y="462" font-size="11" fill="#6b4636" text-anchor="middle">S</text>
+<rect x="1069" y="357.2" width="22" height="86.8" rx="6" fill="#e6ded4"/>
+<text xml:space="preserve" x="1080" y="462" font-size="11" fill="#6b4636" text-anchor="middle">S</text>
+<path d="M857 304 H1095" fill="none" stroke="#5ea8dc" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text xml:space="preserve" x="1095" y="298" font-size="11" fill="#5ea8dc" text-anchor="end">goal</text>
+<rect x="845" y="484" width="260" height="36" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="857" y="507" font-size="13" fill="#6b4636">Sun 13 Dec</text>
+<text xml:space="preserve" x="1093" y="507" font-size="13" fill="#6b4636" text-anchor="end" font-weight="700">1,250 ml</text>
+<rect x="845" y="528" width="260" height="36" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="857" y="551" font-size="13" fill="#6b4636">Sat 12 Dec</text>
+<text xml:space="preserve" x="1093" y="551" font-size="13" fill="#6b4636" text-anchor="end" font-weight="700">900 ml</text>
+<rect x="845" y="572" width="260" height="36" rx="12" fill="#ffffff" stroke="#cbbfb2" stroke-width="1.5"/>
+<text xml:space="preserve" x="857" y="595" font-size="13" fill="#6b4636">Fri 11 Dec</text>
+<text xml:space="preserve" x="1093" y="595" font-size="13" fill="#6b4636" text-anchor="end" font-weight="700">1,800 ml</text>
+<text xml:space="preserve" x="600" y="752" font-size="14" fill="#5ea8dc" text-anchor="middle">1  AI estimate can be edited before saving    2  TDEE calculator suggests the daily goal</text></svg>

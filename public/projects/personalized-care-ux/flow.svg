@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Personalized Care staff flow: from intake to reports" font-family="Quicksand, Mali, sans-serif">
+<title>Personalized Care staff flow: from intake to reports</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbbfb2"/></marker></defs>
+<rect width="1200" height="420" fill="#f7f3ee"/>
+<text x="40" y="44" font-size="20" font-weight="700" text-anchor="start" fill="#6b4636">Customer Care team — one customer, from intake to the monthly report</text>
+<rect x="40" y="76" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="66" cy="104" r="14" fill="#e6ded4"/>
+<text x="66" y="109" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">1</text>
+<text x="90" y="110" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Customer comes in</text>
+<text x="60" y="142" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Visit criteria list, or</text>
+<text x="60" y="163" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">someone asks us to care</text>
+<rect x="330" y="76" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="356" cy="104" r="14" fill="#e6ded4"/>
+<text x="356" y="109" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">2</text>
+<text x="380" y="110" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Add Customer</text>
+<text x="350" y="142" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Once per person</text>
+<text x="350" y="163" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Duplicate check, 2 levels</text>
+<rect x="620" y="76" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="646" cy="104" r="14" fill="#e6ded4"/>
+<text x="646" y="109" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">3</text>
+<text x="670" y="110" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Handover request</text>
+<text x="640" y="142" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">“Customer Care” form:</text>
+<text x="640" y="163" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">who, what, when, urgency</text>
+<rect x="910" y="76" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="936" cy="104" r="14" fill="#e6ded4"/>
+<text x="936" y="109" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">4</text>
+<text x="960" y="110" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Print handover sheet</text>
+<text x="930" y="142" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Same layout as the</text>
+<text x="930" y="163" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">familiar paper form</text>
+<rect x="910" y="262" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="936" cy="290" r="14" fill="#e6ded4"/>
+<text x="936" y="295" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">5</text>
+<text x="960" y="296" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Day before</text>
+<text x="930" y="328" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">“Tomorrow” list</text>
+<text x="930" y="349" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Confirm by phone</text>
+<rect x="620" y="262" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="646" cy="290" r="14" fill="#e6ded4"/>
+<text x="646" y="295" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">6</text>
+<text x="670" y="296" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Visit day</text>
+<text x="640" y="328" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Open the care file:</text>
+<text x="640" y="349" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">preferences + alerts</text>
+<rect x="330" y="262" width="240" height="118" rx="18" fill="#e9f7f0" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="356" cy="290" r="14" fill="#8fd3b6"/>
+<text x="356" y="295" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">7</text>
+<text x="380" y="296" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Record care</text>
+<text x="350" y="328" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">Admin keys in the</text>
+<text x="350" y="349" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">service card; close request</text>
+<rect x="40" y="262" width="240" height="118" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="66" cy="290" r="14" fill="#e6ded4"/>
+<text x="66" y="295" font-size="13" font-weight="700" text-anchor="middle" fill="#6b4636">8</text>
+<text x="90" y="296" font-size="16" font-weight="700" text-anchor="start" fill="#6b4636">Dashboard + reports</text>
+<text x="60" y="328" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">One filter bar</text>
+<text x="60" y="349" font-size="13.5" font-weight="500" text-anchor="start" fill="#6b4636">3 Excel reports</text>
+<line x1="284" y1="135.0" x2="324" y2="135.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="574" y1="135.0" x2="614" y2="135.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="864" y1="135.0" x2="904" y2="135.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="1030.0" y1="198" x2="1030.0" y2="256" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="906" y1="321.0" x2="866" y2="321.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="616" y1="321.0" x2="576" y2="321.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="326" y1="321.0" x2="286" y2="321.0" stroke="#cbbfb2" stroke-width="2.5" marker-end="url(#ah)"/>
+</svg>

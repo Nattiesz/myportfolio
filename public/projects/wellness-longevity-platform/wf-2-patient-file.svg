@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Patient file wireframe for the care team" font-family="Quicksand, Mali, sans-serif">
+<title>Patient file wireframe for the care team</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbbfb2"/></marker></defs>
+<rect width="1200" height="760" fill="#f7f3ee"/>
+<rect x="40" y="30" width="1120" height="680" rx="18" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<line x1="40" y1="70" x2="1160" y2="70" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="62" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="80" cy="50" r="6" fill="#e6ded4"/>
+<circle cx="98" cy="50" r="6" fill="#e6ded4"/>
+<rect x="130" y="41" width="420" height="18" rx="9" fill="#f1ebe3"/>
+<text x="144" y="56" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Provider · Patient file</text>
+<rect x="56" y="86" width="180" height="610" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<rect x="72" y="102" width="34" height="34" rx="10" fill="#e6ded4"/>
+<text x="116" y="125" font-size="15" font-weight="700" text-anchor="start" fill="#6b4636">Wellness</text>
+<circle cx="86" cy="171" r="8" fill="#d3c8bb"/>
+<text x="104" y="176" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Overview</text>
+<circle cx="86" cy="211" r="8" fill="#d3c8bb"/>
+<text x="104" y="216" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Visit intake</text>
+<rect x="66" y="234" width="160" height="34" rx="12" fill="#8fd3b6"/>
+<circle cx="86" cy="251" r="8" fill="#ffffff"/>
+<text x="104" y="256" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Patients</text>
+<circle cx="86" cy="291" r="8" fill="#d3c8bb"/>
+<text x="104" y="296" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Assessments</text>
+<circle cx="86" cy="331" r="8" fill="#d3c8bb"/>
+<text x="104" y="336" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Care plans</text>
+<circle cx="86" cy="371" r="8" fill="#d3c8bb"/>
+<text x="104" y="376" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Nutrition</text>
+<circle cx="86" cy="411" r="8" fill="#d3c8bb"/>
+<text x="104" y="416" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Exercise</text>
+<circle cx="86" cy="451" r="8" fill="#d3c8bb"/>
+<text x="104" y="456" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Vaccines</text>
+<circle cx="86" cy="491" r="8" fill="#d3c8bb"/>
+<text x="104" y="496" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Labs</text>
+<circle cx="86" cy="531" r="8" fill="#d3c8bb"/>
+<text x="104" y="536" font-size="14" font-weight="600" text-anchor="start" fill="#6b4636">Appointments</text>
+<text x="252" y="114" font-size="22" font-weight="700" text-anchor="start" fill="#6b4636">Patient file</text>
+<text x="252" y="136" font-size="13" font-weight="500" text-anchor="start" fill="#6b4636">One page per person: summary, plan and follow-up</text>
+<rect x="252" y="152" width="892" height="60" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<circle cx="286" cy="182" r="20" fill="#e6ded4"/>
+<text x="318" y="178" font-size="15" font-weight="700" text-anchor="start" fill="#6b4636">Somchai K.  ·  54 y  ·  Longevity 90 days</text>
+<rect x="318" y="190" width="160" height="7" rx="3.5" fill="#d3c8bb"/>
+<rect x="902" y="170" width="100" height="21" rx="10.5" fill="#f1ebe3"/>
+<text x="952" y="182.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Allergy alert</text>
+<rect x="1012" y="166" width="120" height="32" rx="16" fill="#8fd3b6"/>
+<text x="1072" y="186.32" font-size="12" font-weight="700" text-anchor="middle" fill="#6b4636">Open My view</text>
+<rect x="252" y="226" width="86" height="30" rx="15" fill="#8fd3b6"/>
+<text x="295" y="246" font-size="12.5" font-weight="700" text-anchor="middle" fill="#6b4636">Summary</text>
+<rect x="346" y="226" width="110" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="401" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Assessment</text>
+<rect x="464" y="226" width="102" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="515" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Care plan</text>
+<rect x="574" y="226" width="102" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="625" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Nutrition</text>
+<rect x="684" y="226" width="94" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="731" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Exercise</text>
+<rect x="786" y="226" width="94" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="833" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Vaccines</text>
+<rect x="888" y="226" width="62" height="30" rx="15" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="919" y="246" font-size="12.5" font-weight="600" text-anchor="middle" fill="#6b4636">Labs</text>
+<rect x="252" y="270" width="250" height="300" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="268" y="296" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Body map</text>
+<circle cx="377" cy="330" r="20" fill="#e6ded4"/>
+<rect x="345" y="354" width="64" height="100" rx="22" fill="#e6ded4"/>
+<rect x="319" y="360" width="20" height="84" rx="10" fill="#e6ded4"/>
+<rect x="415" y="360" width="20" height="84" rx="10" fill="#e6ded4"/>
+<rect x="349" y="458" width="22" height="96" rx="10" fill="#e6ded4"/>
+<rect x="383" y="458" width="22" height="96" rx="10" fill="#e6ded4"/>
+<circle cx="367" cy="382" r="7" fill="#8fd3b6"/>
+<circle cx="425" cy="410" r="7" fill="#8fd3b6"/>
+<rect x="518" y="270" width="300" height="300" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="534" y="296" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Wellness score</text>
+<circle cx="604" cy="370" r="52" fill="none" stroke="#e6ded4" stroke-width="14"/>
+<path d="M 604 318 A 52 52 0 1 1 554 384" fill="none" stroke="#8fd3b6" stroke-width="14" stroke-linecap="round"/>
+<text x="604" y="377" font-size="22" font-weight="700" text-anchor="middle" fill="#6b4636">72</text>
+<text x="682" y="350" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Bio-age</text>
+<rect x="682" y="360" width="60" height="14" rx="7" fill="#d3c8bb"/>
+<text x="682" y="396" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Longevity index</text>
+<rect x="682" y="406" width="60" height="14" rx="7" fill="#d3c8bb"/>
+<text x="534" y="457" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Food</text>
+<rect x="592" y="448" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="448" width="60" height="10" rx="5" fill="#8fd3b6"/>
+<text x="534" y="476" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Move</text>
+<rect x="592" y="467" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="467" width="107" height="10" rx="5" fill="#8fd3b6"/>
+<text x="534" y="495" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Sleep</text>
+<rect x="592" y="486" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="486" width="154" height="10" rx="5" fill="#8fd3b6"/>
+<text x="534" y="514" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Stress</text>
+<rect x="592" y="505" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="505" width="71" height="10" rx="5" fill="#8fd3b6"/>
+<text x="534" y="533" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Social</text>
+<rect x="592" y="524" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="524" width="118" height="10" rx="5" fill="#8fd3b6"/>
+<text x="534" y="552" font-size="11" font-weight="600" text-anchor="start" fill="#6b4636">Habits</text>
+<rect x="592" y="543" width="200" height="10" rx="5" fill="#e6ded4"/>
+<rect x="592" y="543" width="165" height="10" rx="5" fill="#8fd3b6"/>
+<rect x="834" y="270" width="310" height="300" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="850" y="296" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">Lab flags (vs reference)</text>
+<rect x="848" y="314" width="282" height="32" rx="10" fill="#f7f3ee"/>
+<text x="862" y="335" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">LDL</text>
+<rect x="972" y="326" width="50" height="8" rx="4" fill="#d3c8bb"/>
+<text x="1118" y="335" font-size="12" font-weight="700" text-anchor="end" fill="#6b4636">▲ high</text>
+<rect x="848" y="354" width="282" height="32" rx="10" fill="#f7f3ee"/>
+<text x="862" y="375" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">HbA1c</text>
+<rect x="972" y="366" width="50" height="8" rx="4" fill="#d3c8bb"/>
+<text x="1118" y="375" font-size="12" font-weight="700" text-anchor="end" fill="#6b4636">▲ high</text>
+<rect x="848" y="394" width="282" height="32" rx="10" fill="#f7f3ee"/>
+<text x="862" y="415" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Vitamin D</text>
+<rect x="972" y="406" width="50" height="8" rx="4" fill="#d3c8bb"/>
+<text x="1118" y="415" font-size="12" font-weight="700" text-anchor="end" fill="#6b4636">▼ low</text>
+<rect x="848" y="434" width="282" height="32" rx="10" fill="#f7f3ee"/>
+<text x="862" y="455" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">Creatinine</text>
+<rect x="972" y="446" width="50" height="8" rx="4" fill="#d3c8bb"/>
+<text x="1118" y="455" font-size="12" font-weight="500" text-anchor="end" fill="#6b4636">normal</text>
+<rect x="848" y="474" width="282" height="32" rx="10" fill="#f7f3ee"/>
+<text x="862" y="495" font-size="12.5" font-weight="600" text-anchor="start" fill="#6b4636">ALT</text>
+<rect x="972" y="486" width="50" height="8" rx="4" fill="#d3c8bb"/>
+<text x="1118" y="495" font-size="12" font-weight="500" text-anchor="end" fill="#6b4636">normal</text>
+<text x="850" y="530" font-size="12" font-weight="600" text-anchor="start" fill="#6b4636">Next appointment</text>
+<rect x="850" y="542" width="160" height="10" rx="5" fill="#d3c8bb"/>
+<rect x="252" y="584" width="892" height="114" rx="16" fill="#ffffff" stroke="#cbbfb2" stroke-width="2"/>
+<text x="268" y="612" font-size="14" font-weight="700" text-anchor="start" fill="#6b4636">90-day care path</text>
+<line x1="312" y1="656" x2="952" y2="656" stroke="#d3c8bb" stroke-width="4"/>
+<circle cx="312" cy="656" r="12" fill="#8fd3b6" stroke="#ffffff" stroke-width="3"/>
+<text x="312" y="686" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Day 0</text>
+<circle cx="525" cy="656" r="12" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<text x="525" y="686" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Day 30</text>
+<circle cx="738" cy="656" r="12" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<text x="738" y="686" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Day 60</text>
+<circle cx="951" cy="656" r="12" fill="#e6ded4" stroke="#ffffff" stroke-width="3"/>
+<text x="951" y="686" font-size="12" font-weight="600" text-anchor="middle" fill="#6b4636">Day 90</text>
+<text x="992" y="630" font-size="12" font-weight="700" text-anchor="start" fill="#6b4636">Goals</text>
+<rect x="992" y="642" width="36.48" height="21" rx="10.5" fill="#e6ded4"/>
+<text x="1010.24" y="654.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">LDL</text>
+<rect x="1042" y="642" width="54.96" height="21" rx="10.5" fill="#e6ded4"/>
+<text x="1069.48" y="654.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Weight</text>
+<rect x="992" y="670" width="48.8" height="21" rx="10.5" fill="#e6ded4"/>
+<text x="1016.4" y="682.5" font-size="11" font-weight="600" text-anchor="middle" fill="#6b4636">Steps</text>
+<circle cx="492" cy="280" r="11" fill="#5ea8dc"/>
+<text x="492" y="284.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="1136" cy="280" r="11" fill="#5ea8dc"/>
+<text x="1136" y="284.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="1136" cy="596" r="11" fill="#5ea8dc"/>
+<text x="1136" y="600.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="52" cy="742" r="11" fill="#5ea8dc"/>
+<text x="52" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="69" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Body map shows where the findings are</text>
+<circle cx="432" cy="742" r="11" fill="#5ea8dc"/>
+<text x="432" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="449" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">Lab values flagged against reference ranges</text>
+<circle cx="812" cy="742" r="11" fill="#5ea8dc"/>
+<text x="812" y="746.5" font-size="12" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="829" y="747" font-size="13" font-weight="600" text-anchor="start" fill="#5ea8dc">90-day care path with goals</text>
+</svg>
