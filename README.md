@@ -38,8 +38,8 @@
 **2. ดาวน์โหลดโปรเจกต์และติดตั้ง**
 
 ```bash
-git clone https://github.com/Nattiesz/portfolio.git
-cd portfolio
+git clone https://github.com/Nattiesz/myportfolio.git
+cd myportfolio
 npm ci             # ติดตั้ง library ตามเวอร์ชันใน package-lock.json
 npm run dev        # เปิด http://localhost:5173
 ```
